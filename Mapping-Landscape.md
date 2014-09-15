@@ -1,4 +1,4 @@
-|Library|Mapping|Query Generation|Object lifecycle|Jdbc Wrapper|
+|Library|Mapping|QueryGen|ObjectLifecycle|JdbcWrap|
 |---|---|---|---|---|
 |SimpleFlatMapper|Yes|No|No|No|
 |Roma|Yes|No|No|No|
@@ -8,7 +8,7 @@
 |Hibernate|Yes|Yes|Yes|Yes|
 
 
-|Library|Performance|NoConfig|Dependencies|ConstructorInjection|
+|Library|Perf|NoConfig|Dep|ConstructorInj|
 |---|---|---|---|---|
 |SimpleFlatMapper|Very Good|Yes|asm*|Yes|
 |Roma|Very Good|No|spring,javassit,cglib,slf4j|No|
