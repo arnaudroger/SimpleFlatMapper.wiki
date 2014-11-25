@@ -1,4 +1,4 @@
-- [JdbcMapper](/arnaudroger/SimpleFlatMapper/src/main/java/org/sfm/jdbc)
-- [CsvMapper](/arnaudroger/SimpleFlatMapper/src/main/java/org/sfm/csv)
+- [JdbcMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc)
+- [CsvMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/csv)
 - [Performance Java 7](../Performance-Java-7)
 - [Property Mapping](../Property-Mapping)
