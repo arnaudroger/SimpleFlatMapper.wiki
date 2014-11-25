@@ -1,7 +1,6 @@
 See [orm-benchmarks](https://github.com/arnaudroger/orm-benchmark) for benchmark sources and results.
 
-The Hibernate numbers for mysql look wrong, I need to spend some time validating them.
-Seem adding log4j to the pom slow thing drastically with hibernate... will need to rerun the number again with the pom modified.
+The introduction of log4j in the pom impacted the hibernate benchmark, I replace the last run number with a previous run.
 
 In mem HsqlDb
 -------
