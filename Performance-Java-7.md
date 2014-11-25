@@ -1,6 +1,8 @@
 See [orm-benchmarks](https://github.com/arnaudroger/orm-benchmark) for benchmark sources and results.
 
-The Hibernate numbers for mysql look wrong, I need to spend some time validating them
+The Hibernate numbers for mysql look wrong, I need to spend some time validating them.
+Seem adding log4j to the pom slow thing drastically with hibernate... will need to rerun the number again with the pom modified.
+
 In mem HsqlDb
 -------
 Average time ns/op to execute, fetch and map to object the result of a query with 1, 10, 100 and 1000 rows.
