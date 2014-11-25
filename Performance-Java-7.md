@@ -44,13 +44,12 @@ The lower the better.
 |JdbcMapperDynamicNoAsm|243,952.93|321,778.82|682,339.77|3,003,549.52
 |Roma|253,860.87|352,882.58|718,077.47|3,231,870.34
 |Sql2O|260,788.27|368,675.83|776,665.14|3,625,665.28
+|BeanPropertyRowMapper|304,083.26|466,785.52|1,998,807.89|14,649,609.80
 |HibernateStatefull|335,260.63|408,728.39|1,109,191.34|5,605,682.38
 |Jooq.testSqlSmfMapper|347,155.42|427,559.17|862,504.44|3,992,848.11
 |Jooq.testFetchRecord|345,209.38|432,352.72|938,448.50|4,531,427.84
 |Jooq.testSqlWithJooqMapper|350,431.61|438,528.91|892,823.06|4,042,104.61
-|BeanPropertyRowMapper|304,083.26|466,785.52|1,998,807.89|14,649,609.80
 |MyBatis|424,565.50|522,097.96|1,232,858.88|7,414,298.89
-|~~HibernateStatefull~~|414,734.04|603,521.08|2,318,520.92|16,223,061.59
 
 % Difference from PureJdbc Average Time, the lower the better
 ![Mysql difference to PureJdbc](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/mysql-difference-from-purejdbc.png)
