@@ -1,6 +1,6 @@
 See [orm-benchmarks](https://github.com/arnaudroger/orm-benchmark) for benchmark sources and results.
 
-
+The Hibernate numbers for mysql look wrong, I need to spend some time validating them
 In mem HsqlDb
 -------
 Average time ns/op to execute, fetch and map to object the result of a query with 1, 10, 100 and 1000 rows.
@@ -47,7 +47,7 @@ The lower the better.
 |Jooq.testSqlWithJooqMapper|350,431.61|438,528.91|892,823.06|4,042,104.61
 |BeanPropertyRowMapper|304,083.26|466,785.52|1,998,807.89|14,649,609.80
 |MyBatis|424,565.50|522,097.96|1,232,858.88|7,414,298.89
-|HibernateStatefull|414,734.04|603,521.08|2,318,520.92|16,223,061.59
+|~~HibernateStatefull~~|414,734.04|603,521.08|2,318,520.92|16,223,061.59
 
 % Difference from PureJdbc Average Time, the lower the better
 ![Mysql difference to PureJdbc](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/mysql-difference-from-purejdbc.png)
