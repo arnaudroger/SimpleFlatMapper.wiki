@@ -22,7 +22,7 @@ The lower the better.
 |MyBatis|20,142.78|52,291.87|359,531.09|3,493,167.27
 |Jooq.testSqlWithJooqMapper|38,604.32|55,232.34|204,774.29|1,772,289.92
 |BeanPropertyRowMapper|15,024.78|121,918.09|1,191,479.77|11,839,887.44
-|HibernateStatefull|37,067.58|143,725.44|1,339,112.69|12,231,137.68
+|~~HibernateStatefull~~|37,067.58|143,725.44|1,339,112.69|12,231,137.68
 
 % Difference from PureJdbc Average Time, the lower the better
 ![HsqlDb Average time difference to PureJdbc](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/hsqldb-difference-from-purejdbc.png)
