@@ -17,12 +17,12 @@ The lower the better.
 |Roma|2,634.56|6,455.94|43,483.63|410,553.17
 |JdbcMapperDynamicNoAsm|2,214.56|6,671.09|49,871.66|480,406.45
 |Sql2O|6,452.89|12,226.59|66,217.41|609,071.18
+|HibernateStatefull|18,902.73|41,758.94|251,733.36|2,534,663.16
 |Jooq.testSqlSmfMapper|32,822.27|43,472.96|141,448.46|1,118,003.03
 |Jooq.testFetchRecord|29,460.89|44,009.94|176,350.97|1,559,655.25
 |MyBatis|20,142.78|52,291.87|359,531.09|3,493,167.27
 |Jooq.testSqlWithJooqMapper|38,604.32|55,232.34|204,774.29|1,772,289.92
 |BeanPropertyRowMapper|15,024.78|121,918.09|1,191,479.77|11,839,887.44
-|~~HibernateStatefull~~|37,067.58|143,725.44|1,339,112.69|12,231,137.68
 
 % Difference from PureJdbc Average Time, the lower the better
 ![HsqlDb Average time difference to PureJdbc](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/hsqldb-difference-from-purejdbc.png)
@@ -44,6 +44,7 @@ The lower the better.
 |JdbcMapperDynamicNoAsm|243,952.93|321,778.82|682,339.77|3,003,549.52
 |Roma|253,860.87|352,882.58|718,077.47|3,231,870.34
 |Sql2O|260,788.27|368,675.83|776,665.14|3,625,665.28
+|HibernateStatefull|335,260.63|408,728.39|1,109,191.34|5,605,682.38
 |Jooq.testSqlSmfMapper|347,155.42|427,559.17|862,504.44|3,992,848.11
 |Jooq.testFetchRecord|345,209.38|432,352.72|938,448.50|4,531,427.84
 |Jooq.testSqlWithJooqMapper|350,431.61|438,528.91|892,823.06|4,042,104.61
