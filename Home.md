@@ -1,6 +1,6 @@
 - [JdbcMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc)
 - [CsvMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/csv)
-- [Jooq Integration](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jooq)
+- [Jooq Integration](Jooq-Integration)
 - [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
 - [Performance Java 7](Performance-Java-7)
 - [Property Mapping](Property-Mapping)
