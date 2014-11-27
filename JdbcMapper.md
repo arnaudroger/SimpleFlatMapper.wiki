@@ -1,5 +1,20 @@
-JdbcMapper
----------
+# Factory
+
+
+# Mapping definition
+
+## Static definition
+
+## Dynamic definition
+
+## Custom mappings
+
+# Error handling
+
+# Specific jdbc mapping
+
+
+
 
 ```java
 
