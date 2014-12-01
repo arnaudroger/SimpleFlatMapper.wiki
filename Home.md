@@ -4,3 +4,4 @@
 - [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
 - [Performance Java 7](Performance-Java-7)
 - [Property Mapping](Property-Mapping)
+- [Me, Myself and ORM](Why-extended-version)
