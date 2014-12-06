@@ -1,13 +1,5 @@
-The property matching is done by the PropertyFinder. 
-```java
 
-ClassMeta<MyObject> classMeta = new ReflectionService().getClassMeta(MyObject.class);
-PropertyFinder<MyObject> propertyFinder = classMeta.newPropertyFinder();
-
-PropertyMeta<MyObject, ?> prop = propertyFinder.findProperty("my_property");
-
-```
-#
+# The rules
 ## property name matching
 
 ## inner object matching
@@ -18,4 +10,15 @@ PropertyMeta<MyObject, ?> prop = propertyFinder.findProperty("my_property");
 
 ## index discovery
 
-# Why do we need property finder?
+
+# Property Finder
+
+The property matching is done by the PropertyFinder. 
+```java
+
+ClassMeta<MyObject> classMeta = new ReflectionService().getClassMeta(MyObject.class);
+PropertyFinder<MyObject> propertyFinder = classMeta.newPropertyFinder();
+
+PropertyMeta<MyObject, ?> prop = propertyFinder.findProperty("my_property");
+
+```
