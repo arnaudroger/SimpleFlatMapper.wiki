@@ -12,10 +12,13 @@
 ## index discovery
 
 # Injection 
+The property mapping will look for a injection vector in the following order
+
 1. Constructor Injection
 2. Setter Injection
 3. Field Injection
 
+final field semantic is respected.
 
 # Property Finder
 
