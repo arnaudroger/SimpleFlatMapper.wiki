@@ -1,5 +1,6 @@
 
 # The rules
+
 ## property name matching
 
 ## inner object matching
@@ -9,6 +10,11 @@
 ## Tuples
 
 ## index discovery
+
+# Injection 
+1. Constructor Injection
+2. Setter Injection
+3. Field Injection
 
 
 # Property Finder
