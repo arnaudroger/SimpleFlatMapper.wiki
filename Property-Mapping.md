@@ -1,101 +1,21 @@
-Property Mapping
-========
-
-the mapper will assume a column name from the database will be matching the property name ignoring the case and underscores.
-
-ie:
-```
-- my_property => myProperty
-- myproperty => myProperty
-```
-
-Value Injection
-------
-
-The JdbcMapper supports
-- constructor injection - needs asm to get the parameters name -
-- setter injection
-- field injection
-It looks for injection on that order and if asm is present will generate optimised asm version.
-
-
-```sql
-create table MyTable {
-	id bigint,
-	email varchar(256),
-	my_property int
-}
-```
-
+The property matching is done by the PropertyFinder. 
 ```java
-public class MyObject {
-	private final long id;
-	private final String email;
-	private final int myProperty;
 
-	public MyObject(long id, String email,  int myProperty) {
-		this.id = id;
-		this.email = email;
-		this.myProperty = myProperty;
-	}
+ClassMeta<MyObject> classMeta = new ReflectionService().getClassMeta(MyObject.class);
+PropertyFinder<MyObject> propertyFinder = classMeta.newPropertyFinder();
 
-	public long getId() { return id; }
-	public String getEmail() { return email; }
-	public int getProperty() { return myProperty; }
+PropertyMeta<MyObject, ?> prop = propertyFinder.findProperty("my_property");
 
-	public String toString() { ... }
-}
 ```
+#
+## property name matching
 
-Inner object mapping
--------
+## inner object matching
 
-It also supports complex object injection via constructor, field or setter.
+## list/array
 
-```java
-public class OuterObject {
-	String id;
-	MyObject subObject;
-}
-```
+## Tuples
 
-```sql
-select id, sub_object_id, sub_object_email, sub_object_my_property
-```
+## index discovery
 
-If your sub object has a one parameter constructor you can map the column name to the name of the subobject property. And that one does not require asm to do the constructor param naming.
-
-```java
-public class OuterObject {
-	String id;
-	MyObject subObject;
-}
-
-public class MyObject {
-	public MyObject(String argNameNotMatter) {
-	}
-}
-```
-
-```sql
-select id, subObject
-```
-
-List Mapping
--------
-
-And list mapping in an object or at first level.
-
-```java
-public class ListObject {
-	String id;
-	List<MyObject> subObjects;
-}
-```
-
-```sql
-select id,
-	sub_objects_0_id, sub_objects_0_email, sub_objects_0_my_property,
-	sub_objects_1_id,
-	sub_objects_3_id
-```
+# Why do we need property finder?
