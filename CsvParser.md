@@ -7,7 +7,7 @@ try (FileReader reader : new FileReader(myfile)) {
     CsvParser
         .skip(2)
         .stream(sr)
-        .map(strings -> Arrays.toString(strings))
+        .map(Arrays::toString)
         .forEach(System.out::println);
 }
 
