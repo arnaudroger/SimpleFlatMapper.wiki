@@ -14,14 +14,12 @@ try (FileReader reader : new FileReader(myfile)) {
 ```
 
 Java 7
+
 ```java
 try (FileReader reader : new FileReader(myfile)) {
-    CsvParser.skip(2).parse(reader, 
-        new StringArrayConsumer<>(
-            new RowHandler<String[]>() {
-                public void handle(String[] strings) throws Exception {
-		    System.out.println(Arrays.toString(strings);
-		}
-	}));
+    Iterator<String[]> it = CsvParser.skip(2).iterate(reader);
+    while(it.hasNext()) {
+        System.out.println(Arrays.toString(it.next()));
+    }
 }
 ```
