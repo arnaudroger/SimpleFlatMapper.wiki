@@ -8,7 +8,7 @@ try (FileReader reader : new FileReader(myfile)) {
         .skip(2)
         .stream(sr)
         .map(strings -> Arrays.toString(strings))
-       .forEach(System.out::println);
+        .forEach(System.out::println);
 }
 
 ```
