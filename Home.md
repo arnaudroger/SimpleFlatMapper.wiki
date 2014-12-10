@@ -1,4 +1,4 @@
-- [JdbcMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc)
+- [JdbcMapper](JdbcMapper)
 - [CsvMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/csv)
 - [Jooq Integration](Jooq-Integration)
 - [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
