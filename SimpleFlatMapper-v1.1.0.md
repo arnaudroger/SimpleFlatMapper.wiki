@@ -1,12 +1,13 @@
 [SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper)
 ## v1.1.0
 
-[tickets](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.1.0+is%3Aclosed)
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.1.0+is%3Aclosed)
 
 ### [Property Mapping](Property-Mapping)
 * tuple support
 * support generic type resolution
 * index discovery
+
 ### [Csv Parser](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvParser)
 * customizable separator and quote character for csv parser
 * unescaping is now responsibility of the parser
