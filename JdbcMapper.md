@@ -32,5 +32,11 @@ JdbcMapper<MyObject> mapper =
 By default if an exception is thrown during the building of the mapper, the mapping or the for each loop the error is rethrown it is possible to provide your own handler error that will override that behaviour.
 
 ## Field Mapping Error
+
+```java
+JdbcMapperFactory.newInstance().fieldMapperErrorHandler((key, source, target, error) -> {
+        System.out.println("Error ! on " + key + " " + error);
+    });
+```
 ## Mapper Builder Error
 ## For Each Handler Error
