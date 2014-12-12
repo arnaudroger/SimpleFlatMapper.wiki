@@ -23,3 +23,16 @@ try (FileReader reader : new FileReader(myfile)) {
     }
 }
 ```
+
+# Customised separator
+```java
+
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .separator('\t).quote('\'')
+        .stream(reader)
+        .map(Arrays::toString)
+        .forEach(System.out::println);
+}
+
+```
