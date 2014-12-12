@@ -47,7 +47,7 @@ The property mapping will look for a injection vector in the following order
 2. Setter Injection
 3. Field Injection
 
-final field semantic is respected.
+final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters except for one parameter constructors.
 
 # Property Finder
 
