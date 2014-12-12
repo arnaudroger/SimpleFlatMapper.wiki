@@ -13,3 +13,5 @@ you can then get a Stream of MyObject from the ResultSet
 mapper.stream(rs).forEach(System.out::println);
 ```
 
+You can see more information on the [Property Mapping here](Property-Mapping)
+
