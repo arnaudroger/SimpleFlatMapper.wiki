@@ -29,7 +29,7 @@ try (FileReader reader : new FileReader(myfile)) {
 
 try (FileReader reader : new FileReader(myfile)) {
     CsvParser
-        .separator('\t).quote('\'')
+        .separator('\t').quote('\'')
         .stream(reader)
         .map(Arrays::toString)
         .forEach(System.out::println);
