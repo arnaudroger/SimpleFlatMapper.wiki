@@ -1,46 +1,14 @@
-# Factory
+# Getting started
 
+All you need to do is instantiate a mapper via the JdbcMapperFactory. The JdbcMapper should be instantiated only once as it does a lot of reflection work on instantiation. It is thread safe and can be called from multiple thread without synchronisation.
 
-# Mapping definition
+```java 
+JdbcMapper<MyObject> mapper = JdbcMapperFactory.newInstance().newMapper(MyObject.class);
+```
 
-## Static definition
-
-## Dynamic definition
-
-## Custom mappings
-
-# Error handling
-
-# Specific jdbc mapping
-
-
-
+you can then get a Stream of MyObject from the ResultSet
 
 ```java
-
-public class MyDao {
-    private final JdbcMapper<MyObject> mapper = 
-    	JdbcMapperFactory.newInstance().newMapper(MyObject.class);
-    public void printAllLambda(Writer writer, Connection conn) throws SQLException {
-        try (PreparedStatement ps = 
-        		conn.prepareStatement("select id, email, my_property from MyTable")) {
-	        try (ResultSet rs = ps.executeQuery()){
-	            mapper.forEach(rs, (o) -> writer.append(o.toString()).append("\n"));
-	        }
-        }
-    }
-    public void printAll(Writer writer, Connection conn) throws SQLException {
-        try (PreparedStatement ps = 
-        		conn.prepareStatement("select id, email, my_property from MyTable")) {
-	        try (ResultSet rs = ps.executeQuery()){
-	            mapper.forEach(rs, new RowHandler<MyObject>{
-	            	public void handle(MyObject o) throws IOException { 
-	            		writer.append(o.toString()).append("\n")); 
-	            	}  
-	            });
-	        }
-        }
-    }
-}
+mapper.stream(rs).forEach(System.out::println);
 ```
 
