@@ -34,9 +34,23 @@ By default if an exception is thrown during the building of the mapper, the mapp
 ## Field Mapping Error
 
 ```java
-JdbcMapperFactory.newInstance().fieldMapperErrorHandler((key, source, target, error) -> {
+JdbcMapperFactory
+    .newInstance()
+    .fieldMapperErrorHandler((key, source, target, error) -> {
         System.out.println("Error ! on " + key + " " + error);
     });
 ```
 ## Mapper Builder Error
-## For Each Handler Error
+
+```java
+JdbcMapperFactory
+    .newInstance()
+    .mapperBuilderErrorHandler(
+        new MapperBuilderErrorHandler() {
+	    @Override
+            public void getterNotFound(String msg) {}
+	    @Override
+	    public void propertyNotFound(Type target, String property) {}
+	});
+```
+
