@@ -7,7 +7,7 @@ JdbcMapper<MyObject> mapper =
     JdbcMapperFactory.newInstance().newMapper(MyObject.class);
 ```
 
-you can then get a Stream of MyObject from the ResultSet
+you can then get a Stream of MyObject from the ResultSet, the mapping will be done using the ResultSetMetaData.
 
 ```java
 mapper.stream(rs).forEach(System.out::println);
@@ -15,3 +15,17 @@ mapper.stream(rs).forEach(System.out::println);
 
 You can see more information on the [Property Mapping here](Property-Mapping)
 
+# Static Mapping
+
+If you don't want to pay the cost of building the mapping from the ResultSetMetaData you can create a static mapper.
+
+```
+JdbcMapper<MyObject> mapper = 
+    JdbcMapperFactory.newInstance().newBuilder(MyObject.class)
+				.addMapping("id")
+				.addMapping("name")
+				.addMapping("email")
+				.addMapping("year_started").mapper();
+```
+
+# Error handling
