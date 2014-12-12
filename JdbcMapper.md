@@ -29,3 +29,8 @@ JdbcMapper<MyObject> mapper =
 ```
 
 # Error handling
+By default if an exception is thrown during the building of the mapper, the mapping or the for each loop the error is rethrown it is possible to provide your own handler error that will override that behaviour.
+
+## Field Mapping Error
+## Mapper Builder Error
+## For Each Handler Error
