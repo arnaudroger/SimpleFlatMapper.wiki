@@ -58,3 +58,16 @@ JdbcMapperFactory
 	});
 ```
 
+## Row Error Handler
+
+The could thing about writing the documentation is that you identify gaps in the code. The row error handler is called when the RowHandler throws an exception in the for each loop.
+
+It should be possible to change it, but it is currently not...
+
+
+```java
+JdbcMapperFactory
+    .newInstance()
+    .rowErrorHandler((t, target) -> System.out.println("Error ! " + t ));
+
+```
