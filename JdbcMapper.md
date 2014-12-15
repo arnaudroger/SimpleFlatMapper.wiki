@@ -44,6 +44,7 @@ JdbcMapperFactory
         System.out.println("Error ! on " + key + " " + error);
     });
 ```
+
 ## Mapper Builder Error
 
 ```java
