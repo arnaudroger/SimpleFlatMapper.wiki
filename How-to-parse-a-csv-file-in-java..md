@@ -103,11 +103,9 @@ try (Reader reader = new FileReader(myfile)) {
 }
 ```
 
-# So what?
+# Conclusions
+- don't wast time hand coding your parsing.
+- the csv libraries are very easy to use
+- _SimpleFlatMapper is faster and easier to use ... says the guy who wrote it._
 
-- hand coded parser will be slower and will very likely cause problem in the future
-- the csv library are very easy to use
-- Why would I use jackson over opencsv? jackson is faster than open csv.
-- SimpleFlatMapper is now easy to use to parse csv and is also faster.
-- SimpleFlatMapper expose java 8 streams, other should do so to.
 
