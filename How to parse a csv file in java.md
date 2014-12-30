@@ -19,12 +19,25 @@ If you can guarantee that you have no carriage return in your value, no field pr
 
 There are a pletora of library available that allows you to read the file easily without having to worries about multi lined quote protected field. Most of them will also delivered better performance than your hand written code.
 
-## Reading Strings
+Most of them will also provide mapping to object capability. We will look quickly look at 3 of them.
 
 ### Opencsv
-The opencsv library is quote easy to use, it will provide a reader that works like an iterator.
-There has not been much happening on it, but then csv has not changed for a while. There are now multiple forks of the original.
+Also not really maintained anymore it has a good support of different file format. And provide a writer and a reader. There are now a few forks on google code and github.
 
+### jackson-dataformat-csv
+Jackson is the best json parser that I know of and dataformat-csv is an extension that maps the csv to an Object. It's very fast and highly configurable. Although because it's made to map to object it's actually more declaration to just get a String[].
+
+### SimpleFlatMapper
+Is my project and is aimed at mapping flat record to object. As part of that I also wrote a simple csv parser that is essentially a state machine iterating over the chars. It works pretty well and will give the best performance overall.
+
+### [Univocity](https://github.com/uniVocity/univocity-parsers) 
+It's a very complete csv library that perform very well on very big files, unfortunatly not so good on more regular row numbers. I will skip the sample for that one for now as it prob won't be relevant for most uses.
+
+PS still waiting for an update of the benchmark with 1.0.0 of sfm that fixes a lot of perf issue. I also need to update my fork with those result.
+
+## Samples Reading Strings
+
+### Opencsv
 ```java
 try (CSVReader reader = new CSVReader(new FileReader(myfile))) {
     String [] nextLine;
@@ -34,7 +47,6 @@ try (CSVReader reader = new CSVReader(new FileReader(myfile))) {
 }
 ```
 ### jackson-dataformat-csv
-Jackson data is made to map to object and is a bit more cumbersome to just return String[]. 
 
 ```java
 CsvMapper csvMapper = new CsvMapper();
@@ -50,7 +62,6 @@ try (Reader reader = new FileReader(myfile)) {
 ```
 
 ### SimpleFlatMapper 
-Sfm is my project so anything I said will be highly biased.
 
 ```java
 try (Reader reader = new FileReader(myfile)) {
@@ -106,6 +117,7 @@ try (Reader reader = new FileReader(myfile)) {
 # Conclusions
 - don't wast time hand coding your parsing.
 - the csv libraries are very easy to use
+- a fluent api + streams makes things a lot easier to use.
 - _SimpleFlatMapper is faster and easier to use ... says the guy who wrote it._
 
 
