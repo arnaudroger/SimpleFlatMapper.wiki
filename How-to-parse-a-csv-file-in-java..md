@@ -42,7 +42,7 @@ csvMapper.enable(CsvParser.Feature.WRAP_AS_ARRAY);
 ObjectReader oReader = jacksonCsvMapper.reader(String[].class);
 
 try (Reader reader = new FileReader(myfile)) {
-    MappingIterator<String[]> mi = csvMapper.readValues(reader);
+    MappingIterator<String[]> mi = oReader.readValues(reader);
     while (mi.hasNext()) {
         doSomeStuff(mi.next());
     }
@@ -59,5 +59,43 @@ try (Reader reader = new FileReader(myfile)) {
 ```
 
 ## Reading Objects
+### OpenCSV
 
+```
+CsvToBean<MyObject> csvToBean = new CsvToBean<MyObject>();
+HeaderColumnNameTranslateMappingStrategy<MyObject> strategy = new HeaderColumnNameTranslateMappingStrategy<MyObject>();
+strategy.setType(MyObject.class);
 
+try (Reader reader = new FileReader(myfile)) {
+    List<MyObject> list = csvToBean.parse(strategy, new CSVReader(reader));
+    for(MyObject o : list) {
+         doSomeStuffWithObject(o);
+    }
+}finally {
+	reader.close();
+}
+```
+
+### Jackson
+
+```java
+
+CsvMapper csvMapper = new CsvMapper();
+CsvSchema schema = CsvSchema.emptySchema().withHeader(); 
+
+ObjectReader oReader = mapper.reader(MyObject.class).with(schema)
+
+try (Reader reader = new FileReader(myfile)) {
+    MappingIterator<MyObject> mi = oReader.readValues(reader);
+    while (mi.hasNext()) {
+        doSomeStuffWithObject(mi.next());
+    }
+}
+```
+###  Sfm
+
+```java
+        try (Reader reader = new FileReader(myfile)) {
+            CsvParser.mapTo(MyObject.class).stream(reader).forEach(this::doSomeStuffWithObject);
+        }
+```
