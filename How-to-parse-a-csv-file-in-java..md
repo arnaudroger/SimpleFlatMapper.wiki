@@ -63,7 +63,8 @@ try (Reader reader = new FileReader(myfile)) {
 
 ```java
 CsvToBean<MyObject> csvToBean = new CsvToBean<MyObject>();
-HeaderColumnNameTranslateMappingStrategy<MyObject> strategy = new HeaderColumnNameTranslateMappingStrategy<MyObject>();
+HeaderColumnNameTranslateMappingStrategy<MyObject> strategy =
+    new HeaderColumnNameTranslateMappingStrategy<MyObject>();
 strategy.setType(MyObject.class);
 
 try (Reader reader = new FileReader(myfile)) {
@@ -95,6 +96,9 @@ try (Reader reader = new FileReader(myfile)) {
 
 ```java
 try (Reader reader = new FileReader(myfile)) {
-    CsvParser.mapTo(MyObject.class).stream(reader).forEach(this::doSomeStuffWithObject);
+    CsvParser
+        .mapTo(MyObject.class)
+        .stream(reader)
+        .forEach(this::doSomeStuffWithObject);
 }
 ```
