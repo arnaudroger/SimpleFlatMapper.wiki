@@ -20,8 +20,40 @@ If you can guarantee that you have no carriage return in your value, no field pr
 There are a pletora of library available that allows you to read the file easily without having to worries about multi lined quote protected field. Most of them will also delivered better performance than your hand written code.
 
 ## Open csv
+The open csv library is quote easy to use, it will provide a reader that works like an iterator.
+There has not been much happening on it, but then csv has not changed for a while. There is now multiple fork of the original.
+
+```java
+try (CSVReader reader = new CSVReader(new FileReader(myfile))) {
+    String [] nextLine;
+    while ((nextLine = reader.readNext()) != null) {
+        doSomeStuff(nextLine);
+    }
+}
+```
 ## Jackson data
+Jackson data is made to map to object and is a bit more cumbersome to just return String[]. 
+
+```java
+CsvMapper csvMapper = new CsvMapper();
+csvMapper.enable(CsvParser.Feature.WRAP_AS_ARRAY);
+ObjectReader oReader = jacksonCsvMapper.reader(String[].class);
+
+try (Reader reader = new FileReader(myfile)) {
+    MappingIterator<String[]> mi = csvMapper.readValues(reader);
+    while (mi.hasNext()) {
+        doSomeStuff(mi.next());
+    }
+}
+```
+
 ## Sfm 
-## Others
+Sfm is my project so anything I said will be highly biased.
+
+```java
+try (Reader reader = new FileReader(myfile)) {
+    CsvParser.stream(reader).forEach(this::doSomeStuff)
+}
+```
 
 
