@@ -5,13 +5,16 @@
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.2.0+is%3Aclosed)
 
 ### CsvMapper
-* remove static call, replace with fluent dsl
+* remove static call, replace with fluent dsl see [CsvMapper](CsvMapper)
+
 ### Reflection
 * detect class loader visibility issues automatically
 * fix issue with instantiator cache
+
 ### Osgi
 * remove osgi services and activator as now class loader issue automatically detected
 * disable asm in osgi as classloader issue of bundles being refresh it's not worth it for now
+
 ### JdbcMapper
 * allow change of row handler error handler 
 
