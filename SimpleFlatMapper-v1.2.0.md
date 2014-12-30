@@ -5,7 +5,7 @@
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.2.0+is%3Aclosed)
 
 ### CsvMapper
-* remove static call, replace with fluent dsl see [CsvMapper](CsvMapper)
+* replace non fluent call with fluent dsl see [CsvMapper](CsvMapper) [How-to-parse-a-csv-file-in-java](How-to-parse-a-csv-file-in-java)
 
 ### Reflection
 * detect class loader visibility issues automatically
