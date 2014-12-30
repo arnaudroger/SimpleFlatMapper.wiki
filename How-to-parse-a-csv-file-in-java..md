@@ -19,9 +19,11 @@ If you can guarantee that you have no carriage return in your value, no field pr
 
 There are a pletora of library available that allows you to read the file easily without having to worries about multi lined quote protected field. Most of them will also delivered better performance than your hand written code.
 
-## Open csv
+## Reading Strings
+
+### Open csv
 The open csv library is quote easy to use, it will provide a reader that works like an iterator.
-There has not been much happening on it, but then csv has not changed for a while. There is now multiple fork of the original.
+There has not been much happening on it, but then csv has not changed for a while. There are now multiple forks of the original.
 
 ```java
 try (CSVReader reader = new CSVReader(new FileReader(myfile))) {
@@ -31,7 +33,7 @@ try (CSVReader reader = new CSVReader(new FileReader(myfile))) {
     }
 }
 ```
-## Jackson data
+### Jackson data
 Jackson data is made to map to object and is a bit more cumbersome to just return String[]. 
 
 ```java
@@ -47,7 +49,7 @@ try (Reader reader = new FileReader(myfile)) {
 }
 ```
 
-## Sfm 
+### Sfm 
 Sfm is my project so anything I said will be highly biased.
 
 ```java
@@ -55,5 +57,7 @@ try (Reader reader = new FileReader(myfile)) {
     CsvParser.stream(reader).forEach(this::doSomeStuff)
 }
 ```
+
+## Reading Objects
 
 
