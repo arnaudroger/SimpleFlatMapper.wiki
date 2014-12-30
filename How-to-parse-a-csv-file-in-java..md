@@ -61,7 +61,7 @@ try (Reader reader = new FileReader(myfile)) {
 ## Reading Objects
 ### OpenCSV
 
-```
+```java
 CsvToBean<MyObject> csvToBean = new CsvToBean<MyObject>();
 HeaderColumnNameTranslateMappingStrategy<MyObject> strategy = new HeaderColumnNameTranslateMappingStrategy<MyObject>();
 strategy.setType(MyObject.class);
@@ -79,7 +79,6 @@ try (Reader reader = new FileReader(myfile)) {
 ### Jackson
 
 ```java
-
 CsvMapper csvMapper = new CsvMapper();
 CsvSchema schema = CsvSchema.emptySchema().withHeader(); 
 
@@ -95,7 +94,7 @@ try (Reader reader = new FileReader(myfile)) {
 ###  Sfm
 
 ```java
-        try (Reader reader = new FileReader(myfile)) {
-            CsvParser.mapTo(MyObject.class).stream(reader).forEach(this::doSomeStuffWithObject);
-        }
+try (Reader reader = new FileReader(myfile)) {
+    CsvParser.mapTo(MyObject.class).stream(reader).forEach(this::doSomeStuffWithObject);
+}
 ```
