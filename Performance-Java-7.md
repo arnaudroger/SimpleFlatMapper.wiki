@@ -63,7 +63,7 @@ Csv Mapping
 -------
 
 
-Jmh benchmark. Average time in us to parse and map to object a csv file with 10, 1000 and 100000 rows.
+Jmh benchmark. Average time in us to parse to string[] or map to object a csv file with 10, 1000 and 100000 rows.
 The lower the better.
 
 
@@ -78,5 +78,5 @@ The lower the better.
 |OpenCsvMapper|21,203.23|33,196.16|152,187.01|1,348,454.90
 |UnivocityCsvMapper|5,333,892.72|5,398,188.54|5,492,224.03|6,411,397.53
 
-% Difference from Jackson Average Time, the lower the better
-![Difference from Jackson](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/csv-java7.png)
+% Difference from ReadSfmCsvParserCC Average Time, the lower the better
+![Difference from ReadSfmCsvParserCC](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/csv-java7.png)
