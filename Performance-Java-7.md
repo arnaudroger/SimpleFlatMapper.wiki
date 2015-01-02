@@ -69,9 +69,14 @@ The lower the better.
 
 |Type/NbRows|1|10|100|1000|
 |---------|---:|---:|---:|---:|
-|JacksonCsvMapper|1,118.47|9,118.87|85,848.88|792,258.04
-|ReadSfmCsvMapper|2,316.74|6,360.36|54,518.06|569,732.59
-|OpenCsvMapper|2,602.02|13,782.47|127,311.26|1,330,882.55
+|ReadSfmCsvParserCC|20,584.62|23,730.37|52,360.85|366,639.38
+|ReadSfmCsvParser|20,614.28|24,150.91|60,806.27|428,892.15
+|JacksonCsvParser|19,617.47|24,818.92|76,091.80|609,871.26
+|ReadSfmCsvMapper|21,134.15|25,295.15|66,029.66|547,569.08
+|JacksonCsvMapper|19,972.12|27,252.62|97,386.60|833,531.50
+|OpenCsvParser|21,081.64|28,698.62|105,820.02|922,870.29
+|OpenCsvMapper|21,203.23|33,196.16|152,187.01|1,348,454.90
+|UnivocityCsvMapper|5,333,892.72|5,398,188.54|5,492,224.03|6,411,397.53
 
 % Difference from Jackson Average Time, the lower the better
 ![Difference from Jackson](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/csv-java7.png)
