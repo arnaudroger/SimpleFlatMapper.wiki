@@ -2,6 +2,8 @@ See [orm-benchmarks](https://github.com/arnaudroger/orm-benchmark) for benchmark
 
 The introduction of log4j in the pom impacted the hibernate benchmark, I replace the last run number with a previous run.
 
+Notes. the last update see a change in the pattern in the results, it might be due to a change of config on my machine.
+
 In mem HsqlDb
 -------
 Average time ns/op to execute, fetch and map to object the result of a query with 1, 10, 100 and 1000 rows.
