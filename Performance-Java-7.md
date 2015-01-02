@@ -36,19 +36,20 @@ The lower the better.
 
 |Type/NbRows|1|10|100|1000|
 |---------|---:|---:|---:|---:|
-|JdbcMapperDynamic|244,132.45|303,217.51|667,957.81|2,982,436.00
-|PureJdbc|239,473.80|309,337.96|642,470.12|2,869,874.95
-|JdbcMapperStatic|240,930.98|312,776.74|646,734.60|2,867,544.47
-|JdbcMapperStaticNoAsm|241,145.05|315,291.14|661,614.65|2,913,358.80
-|JdbcMapperDynamicNoAsm|243,952.93|321,778.82|682,339.77|3,003,549.52
-|Roma|253,860.87|352,882.58|718,077.47|3,231,870.34
-|Sql2O|260,788.27|368,675.83|776,665.14|3,625,665.28
-|BeanPropertyRowMapper|304,083.26|466,785.52|1,998,807.89|14,649,609.80
-|HibernateStatefull|335,260.63|408,728.39|1,109,191.34|5,605,682.38
-|Jooq.testSqlSmfMapper|347,155.42|427,559.17|862,504.44|3,992,848.11
-|Jooq.testFetchRecord|345,209.38|432,352.72|938,448.50|4,531,427.84
-|Jooq.testSqlWithJooqMapper|350,431.61|438,528.91|892,823.06|4,042,104.61
-|MyBatis|424,565.50|522,097.96|1,232,858.88|7,414,298.89
+|PureJdbc|245,656.97|320,380.17|729,210.15|2,895,357.10
+|JdbcMapperStatic|251,270.09|320,653.79|733,313.02|2,875,003.36
+|JdbcMapperDynamic|248,157.25|334,258.93|750,968.87|2,992,474.71
+|JdbcMapperStaticNoAsm|247,415.98|343,042.86|745,021.39|3,068,639.02
+|JdbcMapperDynamicNoAsm|251,177.79|348,578.86|764,346.22|3,175,026.15
+|Roma|259,116.64|384,132.92|796,816.93|3,227,048.33
+|Sql2O|262,054.32|405,365.22|838,182.64|3,562,668.86
+|HibernateStatefull|336,939.80|426,423.35|1,115,869.80|5,682,184.56
+|Jooq.testSqlSmfMapper|348,344.11|436,034.03|896,927.74|4,004,866.97
+|Jooq.testFetchRecord|347,525.13|450,962.73|963,248.30|4,493,950.56
+|Jooq.testSqlWithJooqMapper|353,089.58|451,104.95|919,301.63|4,062,534.46
+|BeanPropertyRowMapper|319,099.37|513,320.26|2,039,824.24|14,979,374.50
+|MyBatis|436,415.82|533,972.72|1,244,039.59|7,506,197.17
+
 
 % Difference from PureJdbc Average Time, the lower the better
 ![Mysql difference to PureJdbc](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/mysql-difference-from-purejdbc.png)
