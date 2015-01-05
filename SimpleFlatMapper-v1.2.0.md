@@ -1,4 +1,4 @@
-[SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper) provides very fast and easy to use mapper for
+[SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper) provides fast and easy to use mapper for
 
 - [ResultSet aka micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper)
 - [Csv](src/main/java/org/sfm/csv)
