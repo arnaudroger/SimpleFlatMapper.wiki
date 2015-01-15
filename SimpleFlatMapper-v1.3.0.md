@@ -37,13 +37,14 @@ CsvParser.mapTo(String.class, Date.class).stream(reader);
 JdbcMapperFactory.newInstance().addCustomGetter("id", getter).newMapper(MyClass.class);
 ```
 
-
 ### Mapping
 
 * support java lang type as root object
 ```java
 CsvParser.mapTo(String.class).stream(reader);
 ```
+
+### Sql2o integration
 
 ## v1.2.0
 
