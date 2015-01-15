@@ -11,6 +11,39 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 ## v1.3.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.3.0)
 
+### CsvMapper
+
+* allow for field customisation date format or custom reader
+```java
+CsvMapperFactory
+    .newInstance()
+    .addColumnDefinition("date", CsvColumnDefinition.dateFormatDefinition("yyyyMMdd")
+    .newMapper(MyClass.class);
+
+CsvMapperFactory.newInstance()
+    .newBuilder(MyClass.class)
+    .addMapping("date", CsvColumnDefinition.dateFormatDefinition("yyyyMMdd")
+    .mapper();
+```
+* support tuple on the csv dsl
+```java
+CsvParser.mapTo(String.class, Date.class).stream(reader);
+```
+
+### JdbcMapper
+
+* allow for getter customisation
+```java
+JdbcMapperFactory.newInstance().addCustomGetter("id", getter).newMapper(MyClass.class);
+```
+
+
+### Mapping
+
+* support java lang type as root object
+```java
+CsvParser.mapTo(String.class).stream(reader);
+```
 
 ## v1.2.0
 
