@@ -45,7 +45,11 @@ CsvParser.mapTo(String.class).stream(reader);
 ```
 
 ### Sql2o integration
-
+```java
+Query query = sql2o.open().createQuery("select * from table");
+query.setResultSetHandlerFactoryBuilder(new SfmResultSetHandlerFactoryBuilder());
+List<DbObject> dbObjects = query.executeAndFetch(DbObject.class);
+```
 ## v1.2.0
 
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.2.0+is%3Aclosed)
