@@ -28,6 +28,19 @@ JdbcMapper<MyObject> mapper =
 				.addMapping("year_started").mapper();
 ```
 
+# Custom Reader
+
+If you are not happy with the way the mapper get the value from the result set you can provide your own Getter<ResultSet, P> either on the factory attached to the column name or on the builder for a static mapping.
+
+```
+JdbcMapper<MyObject> mapper = 
+    JdbcMapperFactory
+        .newInstance(
+        .addCustomGetter("id",
+            (target) -> Long.parseLong(target.getString("id"))).newMapper();
+
+```
+
 # Cleanup resources
 
 The mapper does not close the result set, it is still you responsibility to close the used resource.
