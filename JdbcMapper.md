@@ -35,9 +35,17 @@ If you are not happy with the way the mapper get the value from the result set y
 ```
 JdbcMapper<MyObject> mapper = 
     JdbcMapperFactory
-        .newInstance(
+        .newInstance()
         .addCustomGetter("id",
-            (target) -> rs.getLong("id") + 2000).newMapper();
+            (target) -> rs.getLong("id") + 2000).newMapper(MyObject.class);
+
+JdbcMapper<MyObject> staticMapper = 
+    JdbcMapperFactory
+        .newInstance()
+        .newBuilder(MyObject.class)
+        .addMapping("id", 
+            FieldMapperColumnDefinition.customGetter((target) -> rs.getLong("id") + 2000))
+        .mapper();
 
 ```
 
