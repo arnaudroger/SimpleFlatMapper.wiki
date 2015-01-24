@@ -37,7 +37,7 @@ JdbcMapper<MyObject> mapper =
     JdbcMapperFactory
         .newInstance(
         .addCustomGetter("id",
-            (target) -> Long.parseLong(target.getString("id"))).newMapper();
+            (target) -> rs.getLong("id") + 2000).newMapper();
 
 ```
 
