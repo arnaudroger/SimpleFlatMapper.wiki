@@ -37,5 +37,27 @@ try (FileReader reader : new FileReader(myfile)) {
 
 ```
 
+# With CsvMapper
+```java
 
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .separator('\t').quote('\'')
+        .mapTo(MyObject.class)
+        .stream(reader)
+        .forEach(System.out::println);
+}
+
+
+CsvMapper mapper = ...;
+
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .separator('\t').quote('\'')
+        .mapWith(mapper)
+        .stream(reader)
+        .forEach(System.out::println);
+}
+
+```
 
