@@ -38,6 +38,8 @@ try (FileReader reader : new FileReader(myfile)) {
 ```
 
 # With CsvMapper
+
+## Map to object
 ```java
 
 try (FileReader reader : new FileReader(myfile)) {
@@ -47,8 +49,22 @@ try (FileReader reader : new FileReader(myfile)) {
         .stream(reader)
         .forEach(System.out::println);
 }
+```
 
+## Map to tuple
+```java
 
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .separator('\t').quote('\'')
+        .mapTo(String.class, Date.class, MyObject.class)
+        .stream(reader)
+        .forEach(System.out::println);
+}
+```
+
+## Map with mapper
+```java
 CsvMapper mapper = ...;
 
 try (FileReader reader : new FileReader(myfile)) {
