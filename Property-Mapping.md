@@ -29,8 +29,8 @@ for a property property.subProperty the following will match
 if the type of the object is a array or a list then the finder will look for the first number in the column and use at as the index to put the element in.
 if there is a subproperty specify after the number that will be match against the element class. If not it will look for a 1 argument constructor.
 
-* List<String> myList, 'my_list_3' -> will match against the 3 element of the list as a String.
-* List<MyObject> myList, 'my_list_3_id' -> will match against the 3 element of the list property id of MyObject.
+* List<String> myList, 'my_list_3' -> will match against the 3rd element of the list as a String.
+* List<MyObject> myList, 'my_list_3_id' -> will match against property id of the 3rd element of the list.
 
 ## Tuples
 
