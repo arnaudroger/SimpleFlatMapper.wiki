@@ -77,3 +77,43 @@ try (FileReader reader : new FileReader(myfile)) {
 
 ```
 
+## customised date format
+
+to change the date format you will need to do that at the mapper level hence use the mapWith function.
+
+You can either change the default date format
+
+```java
+CsvMapper<MyObject> mapper =
+    CsvMapperFactory
+        .newInstance()
+        .defaultDateFormat("yyyyMMdd")
+        .newMapper(MyObject.class);
+
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .mapWith(mapper)
+        .stream(reader)
+        .forEach(System.out::println);
+}
+
+```
+
+Or override the format for a specific field.
+
+
+```java
+CsvMapper<MyObject> mapper = 
+    CsvMapperFactory
+        .newInstance()
+        .addColumnDefinition("my_date_column", CsvColumnDefinition.dateFormatDefinition("yyyyMMdd"))
+        .newMapper(MyObject.class);
+
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .mapWith(mapper)
+        .stream(reader)
+        .forEach(System.out::println);
+}
+
+```
