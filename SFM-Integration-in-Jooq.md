@@ -29,7 +29,7 @@ when instantiating your DSL. your will then be able to do fetchInto with a very 
 
 # SFM on the ResultSet
 
-Also the RecordMapperProvider is useful you will still pay the price of instantiation the record object. Sfm can work directly on the ResultSet and thanks to the non intrusive nature of Jooq we can plug sfm at that point.
+Also the RecordMapperProvider is useful you will still pay the price of instantiating the record object. Sfm can work directly on the ResultSet and thanks to the non intrusive nature of Jooq we can plug sfm at that point.
 
 ```java 
 JdbcMapper mapper = JdbcMapperFactory.newInstance().newMapper(MyObject.class);
