@@ -1,10 +1,10 @@
 # Introduction
 
 SimpleFlatMapper is a library specialised on mapping flat record - ResultSet, csv etc... - to deep Object. It aims to do it with a very low runtime cost and configuration.
-The project is hosted on [github](https://github.com/arnaudroger/SimpleFlatMapper) and provides a Csv parser/mapper and ResultSet mapper. It also provides integration with Jooq, QueryDsl, Spring Jdbc and Sql2o.
 
-I will here be focusing on the Jooq integration. Jooq is a very popular library to manage your interaction with a RDBMS that allow you to express your sql query with type safety.
+The project is hosted on [github](https://github.com/arnaudroger/SimpleFlatMapper) and provides a Csv parser/mapper and ResultSet mapper. It also provides integration with Jooq, QueryDsl, Spring Jdbc and Sql2o. The binaries are available in [maven central](http://search.maven.org/#artifactdetails%7Ccom.github.arnaudroger%7CsimpleFlatMapper%7C1.4.1%7Cbundle).
 
+I will here be focusing on the Jooq integration. Jooq is a very popular library to manage your interaction with a RDBMS that allow you to express your sql query in a type safe way.
 
 # Jooq mapping
 
