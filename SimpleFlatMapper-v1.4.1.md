@@ -10,6 +10,7 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 
 ## v1.4.1
 [Issues 1.4.1](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.4.1)
+
 [Issues 1.4.0](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.4.0)
 
 
