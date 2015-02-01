@@ -13,6 +13,41 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 
 [Issues 1.4.0](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.4.0)
 
+### Csv
+* Joda DateTime, LocalDate, LocalTime, LocalDateTime supports
+* can provide on CellValueReaderFactory
+* can specify CsvColumnDefinition via a predicate 
+
+```java 
+CsvMapperFactory
+    .newInstance()
+    .addColumnDefinition(
+        (k) -> k.getName().endsWith("_date"), 
+        CsvColumnDefinition.dateFormatDefinition("yyyyMMdd")
+    ).newMapper(MyObject.class)
+```
+* add convenience method to override the headers
+```java
+CsvParser
+    .mapTo(String.class, String.class)
+    .overrideWithDefaultHeaders()
+    .iterate(new StringReader("key,value\nvalue1,value2"));
+
+CsvParser.mapTo(String.class, String.class)
+    .defaultHeaders()
+    .iterate(new StringReader("value1,value2"));
+```
+### JdbcMapper 
+* Joda DateTime, LocalDate, LocalTime, LocalDateTime supports
+* can specify CsvColumnDefinition via a predicate 
+```java 
+JdbcMapperFactory
+    .newInstance()
+    .addColumnDefinition(
+        (k) -> k.getName().endsWith("_date"), 
+        columnDefinition)
+    ).newMapper(MyObject.class)
+```
 
 ## v1.3.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.3.0)
