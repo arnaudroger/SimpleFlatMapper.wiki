@@ -66,7 +66,10 @@ The time gain compare to the record fetching is
 |---:|---:|---:|---:|
 |1%|6%|9%|20%
 
+That ran using jmh 1.5.1 on a i5 Ivy Bridge with 6GB of RAM, Ubuntu, Mysql 5.6, Java 8, SFM 1.4.1, Jooq 3.4.4.
+
 # Summary
 
-Because Jooq is very flexible you can easily integrate in with other libraries that might solve part of the problem better for you. If you care about those 20% you can still use Jooq and combine with SimpleFlatMapper to keep type safety and get strong performance. By doing it that you can also leverage very adaptive mapping logic from SFM which does constructor injection and object inside object injection.
+If you care about those 20% you can still use Jooq and combine with SimpleFlatMapper to keep type safety and get stronger performance. By doing it that you can also leverage very adaptive mapping logic from SFM which does constructor injection and object inside object injection.
 
+PS: but you will lose some of the Record functionality.
