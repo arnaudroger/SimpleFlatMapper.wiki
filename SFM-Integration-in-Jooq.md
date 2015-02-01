@@ -65,3 +65,8 @@ The time gain compare to the record fetching is
 |1|10|100|1000
 |---:|---:|---:|---:|
 |1%|6%|9%|20%
+
+# Summary
+
+Because Jooq is very flexible you can easily integrate in with other libraries that might solve part of the problem better for you. If you care about those 20% you can still use Jooq and combine with SimpleFlatMapper to keep type safety and get strong performance. By doing it that you can also leverage very adaptive mapping logic from SFM which does constructor injection and object inside object injection.
+
