@@ -44,5 +44,9 @@ try (ResultSet rs = query.fetchResultSet()) {
 That will allow you to get the query generation power of Jooq and the close to pure Jdbc performance of SimpleFlatMapper.
 
 
+# Benchmark
+
+
+
 
 
