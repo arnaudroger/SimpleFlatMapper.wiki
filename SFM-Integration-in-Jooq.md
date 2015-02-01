@@ -46,7 +46,22 @@ That will allow you to get the query generation power of Jooq and the close to p
 
 # Benchmark
 
+Here are the result of number of ns to execute and fetch 1, 10, 100 and 1000 rows from a local mysql with the different mapping strategies in comparaison to a pure Jdbc implementation.
 
+|Type|1|10|100|1000
+|---|---:|---:|---:|---:|
+|PureJdbc|235,070.92|274,056.72|614,591.85|2,353,159.69
+|Jooq.testSqlSfmMapperOnResultSet|331,101.07|358,350.59|737,435.33|2,614,086.19
+|Jooq.testFetchRecord|334,075.47|382,449.42|812,955.04|3,229,483.74
+|Jooq.testSqlSfmAsProviderMapper|336,108.13|384,757.23|816,275.20|3,364,260.93
+|Jooq.testSqlWithJooqMapper|340,480.68|399,280.99|873,295.52|3,881,600.20
 
+And here is a graph of the % difference from the pure Jdbc time 
 
+![Mapping Strategies compare to PureJdbc](https://github.com/arnaudroger/orm-benchmark/blob/master/src/main/resources/graphs/jooq_sfm.png)
 
+The time gain compare to the record fetching is 
+
+|1|10|100|1000
+|---:|---:|---:|---:|
+|1%|6%|9%|20%
