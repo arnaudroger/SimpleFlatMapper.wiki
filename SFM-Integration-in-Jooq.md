@@ -10,8 +10,8 @@ I will here be focusing on the Jooq integration. Jooq is a very popular library 
 
 There are 2 mapping strategies available in Jooq.
 
-1 the generated classes from the db information you will get a record that will have named getters matching the column name.
-2 the fetchInto(Class) call that will call Jooq inner mapper or any specified in the configuration.
+* the generated classes from the db information you will get a record that will have named getters matching the column name.
+* the fetchInto(Class) call that will call Jooq inner mapper or any specified in the configuration.
 
 because fetchInto has to go through the Record creation it's uses will mainly be when you are querying on a Record that is not mapped to an object - ie sub set of field, joins -.
 
