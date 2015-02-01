@@ -50,11 +50,11 @@ Here are the result of number of ns to execute and fetch 1, 10, 100 and 1000 row
 
 |Type|1|10|100|1000
 |---|---:|---:|---:|---:|
-|PureJdbc|235,070.92|274,056.72|614,591.85|2,353,159.69
-|Jooq.testSqlSfmMapperOnResultSet|331,101.07|358,350.59|737,435.33|2,614,086.19
-|Jooq.testFetchRecord|334,075.47|382,449.42|812,955.04|3,229,483.74
-|Jooq.testSqlSfmAsProviderMapper|336,108.13|384,757.23|816,275.20|3,364,260.93
-|Jooq.testSqlWithJooqMapper|340,480.68|399,280.99|873,295.52|3,881,600.20
+|Pure Jdbc|235,070.92|274,056.72|614,591.85|2,353,159.69
+|Sfm on ResultSet|331,101.07|358,350.59|737,435.33|2,614,086.19
+|Fetch Record|334,075.47|382,449.42|812,955.04|3,229,483.74
+|Fetch Into SFM|336,108.13|384,757.23|816,275.20|3,364,260.93
+|Fetch Into JooqMapper|340,480.68|399,280.99|873,295.52|3,881,600.20
 
 And here is a graph of the % difference from the pure Jdbc time 
 
