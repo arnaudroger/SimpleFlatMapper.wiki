@@ -29,7 +29,7 @@ when instantiating your DSL. You will then be able use fetchInto with a cost ver
 
 # SFM on the ResultSet
 
-Also the RecordMapperProvider is useful you will still pay the price of instantiating the record object. Sfm can work directly on the ResultSet and thanks to the non intrusive nature of Jooq we can plug sfm at that point.
+Because the RecordMapperProvider works on the record that we don't need we are not as performant as working directly with the ResultSet. Fortunately Jooq allows you to fetch the ResultSet directly avoiding the cost of the transition form ResultSet to Record.
 
 ```java 
 JdbcMapper mapper = JdbcMapperFactory.newInstance().newMapper(MyObject.class);
@@ -42,7 +42,6 @@ try (ResultSet rs = query.fetchResultSet()) {
 ```
 
 That will allow you to get the query generation power of Jooq and the close to pure Jdbc performance of SimpleFlatMapper.
-
 
 # Benchmark
 
