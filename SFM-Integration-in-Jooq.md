@@ -69,6 +69,6 @@ The test was excecuted using jmh 1.5.1 on a i5 Ivy Bridge with 6GB of RAM, Ubunt
 
 # Summary
 
-If you care about those 20% you can still use Jooq and combine with SimpleFlatMapper to keep type safety and get stronger performance. By doing it that you can also leverage very adaptive mapping logic from Sfm which does constructor injection and object inside object injection.
+..... TBC
 
-PS: but you will lose some of the Record functionality.
+
