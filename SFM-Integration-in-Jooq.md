@@ -45,7 +45,7 @@ That will allow you to get the query generation power of Jooq and the close to p
 
 # Benchmark
 
-Here are the result of number of ns to execute and fetch 1, 10, 100 and 1000 rows from a local mysql with the different mapping strategies in comparaison to a pure Jdbc implementation.
+Here are the results of the number of nano seconds to execute and fetch 1, 10, 100 and 1000 rows from a local mysql with the different mapping strategies in comparaison to a pure Jdbc implementation. The lower the better.
 
 |Type|1|10|100|1000
 |---|---:|---:|---:|---:|
