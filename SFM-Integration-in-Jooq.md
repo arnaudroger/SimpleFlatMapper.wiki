@@ -59,13 +59,13 @@ And here is a graph of the % difference from the pure Jdbc time
 
 ![Mapping Strategies compare to PureJdbc](https://github.com/arnaudroger/orm-benchmark/blob/master/src/main/resources/graphs/jooq_sfm.png)
 
-The time gain compare to the record fetching is 
+The percentage time gain from the record fetch.
 
 |1|10|100|1000
 |---:|---:|---:|---:|
 |1%|6%|9%|20%
 
-That ran using jmh 1.5.1 on a i5 Ivy Bridge with 6GB of RAM, Ubuntu, Mysql 5.6, Java 8, SFM 1.4.1, Jooq 3.4.4.
+The test was excecuted using jmh 1.5.1 on a i5 Ivy Bridge with 6GB of RAM, Ubuntu, Mysql 5.6, Java 8, SFM 1.4.1, Jooq 3.4.4.
 
 # Summary
 
