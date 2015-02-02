@@ -1,19 +1,19 @@
 # Introduction
 
-SimpleFlatMapper is a library specialised on mapping flat record - ResultSet, csv etc... - to deep Object. It aims to do it with a very low runtime cost and configuration.
+SimpleFlatMapper is a library specialising in mapping flat records - ResultSet, csv etc... - to deep Object. It aims to do this with a very low runtime cost and no configuration.
 
 The project is hosted on [github](https://github.com/arnaudroger/SimpleFlatMapper) and provides a Csv parser/mapper and ResultSet mapper. It also provides integration with Jooq, QueryDsl, Spring Jdbc and Sql2o. The binaries are available in [maven central](http://search.maven.org/#artifactdetails%7Ccom.github.arnaudroger%7CsimpleFlatMapper%7C1.4.1%7Cbundle).
 
-I will here be focusing on the Jooq integration. Jooq is a very popular library to manage your interaction with a RDBMS that allow you to express your sql query in a type safe way.
+This article will focus on the Jooq integration, a very popular library to manage your interaction with a RDBMS that allows you to express your sql query in a type safe way.
 
 # Jooq mapping
 
 There are 2 mapping strategies available in Jooq.
 
-* the generated classes from the db information you will get a record that will have named getters matching the column name.
-* the fetchInto(Class) call that will call Jooq inner mapper or any specified in the configuration.
+* the generated classes from the db information. You will get a record that will have named getters matching the column names.
+* the fetchInto(Class) call that will call Jooq mapper or a third party mapper specified in the configuration.
 
-because fetchInto has to go through the Record creation it's uses will mainly be when you are querying on a Record that is not mapped to an object - ie sub set of field, joins -.
+because fetchInto has to go through the Record creation its use will mainly be when you are querying on a Record that does not map to an object - ie sub set of field, joins -.
 
 # SFM as a RecordMapperProvider
 
