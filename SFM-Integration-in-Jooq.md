@@ -13,11 +13,11 @@ There are 2 mapping strategies available in Jooq.
 * the generated classes from the db information. You will get a record that will have named getters matching the column names.
 * the fetchInto(Class) method that will call the Jooq mapper or a third party mapper specified in the configuration.
 
-because fetchInto has to go through the Record creation its use will mainly be when your query does not map to an generated object - ie sub set of field, joins -.
+because fetchInto has to go through the Record creation, its use will mainly be when your query does not map to an generated object - ie sub set of field, joins -.
 
 # SFM as a RecordMapperProvider
 
-Sfm can be plug into the fetchInto mapping. 
+Sfm can be plugged into the fetchInto mapping. 
 
 All you need to do is 
 
@@ -25,7 +25,7 @@ All you need to do is
 DSL.set(new SfmRecordMapperProvider()));
 ```
 
-when instantiating your DSL. your will then be able to do fetchInto with a very low cost and the flexibility that SFM offers.
+when instantiating your DSL. You will then be able use fetchInto with a cost very close to fetching the record - see the performance section - and the flexibility that SFM offers.
 
 # SFM on the ResultSet
 
