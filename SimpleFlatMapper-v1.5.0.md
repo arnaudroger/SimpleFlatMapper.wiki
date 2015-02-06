@@ -15,16 +15,40 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 JdbcMapper
 * check null only id result return 0
 * Calendar support
-* Timezone setting support
 * support custom getter factory on column definition
 * easier column definition composition
-
+```java
+FieldMapperColumnDefinition.<JdbcColumnKey,ResultSet>identity()
+    .addRename("blop")
+    .addGetter(getter)
+    .addFieldMapper(fieldMapper)
+    .addGetterFactory(getterFactory)
+```
 CsvMapper
 * Calendar support
 * Timezone setting support
 * support CellValueReaderFactory on column definition
 * easier column definition composition
+```java
+CsvColumnDefinition.IDENTITY
+    .addDateFormat("yyyyMM")
+    .addRename("new_name")
+    .addCustomReader(reader)
+    .addCustomCellValueReaderFactory(cellValueReaderFactory)
+    .addTimeZone(tz);
+```
+* can add column definition on Parser DSL
+```java 
 
+// dynamic mapper
+CsvParser.mapTo(String.class, String.class)
+    .columnDefinition("1", CsvColumnDefinition.customReaderDefinition(cellReader));
+
+// static mapper
+CsvParser.mapTo(String.class, String.class)
+    .addMapping("0")
+    .addMapping("1", CsvColumnDefinition.customReaderDefinition(cellReader))
+```
 
 ## v1.4.1
 [Issues 1.4.1](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.4.1)
@@ -35,7 +59,6 @@ CsvMapper
 * Joda DateTime, LocalDate, LocalTime, LocalDateTime supports
 * can provide on CellValueReaderFactory
 * can specify CsvColumnDefinition via a predicate 
-
 ```java 
 CsvMapperFactory
     .newInstance()
