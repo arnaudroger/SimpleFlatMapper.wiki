@@ -10,6 +10,21 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 
 ## v1.5.0
 [Issues 1.5.0](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.5.0)
+* Change groupId to org.simpleflatmapper
+
+JdbcMapper
+* check null only id result return 0
+* Calendar support
+* Timezone setting support
+* support custom getter factory on column definition
+* easier column definition composition
+
+CsvMapper
+* Calendar support
+* Timezone setting support
+* support CellValueReaderFactory on column definition
+* easier column definition composition
+
 
 ## v1.4.1
 [Issues 1.4.1](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.4.1)
