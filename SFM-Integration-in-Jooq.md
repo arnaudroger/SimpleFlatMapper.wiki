@@ -79,7 +79,9 @@ On top of the performance gain SFM offer a very flexible [mapping strategy](http
 the following query for example will be map without configuration to the following object structure :
 
 ```sql
-select id, firstname, lastname, address_0_postcode, address_0_street, address_0_country, address_1_postcode
+select id, firstname, lastname,
+       addresses_0_postcode, addresses_0_street, addresses_0_country, 
+       addresses_1_postcode
 ```
 
 ```java
