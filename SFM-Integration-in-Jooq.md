@@ -65,18 +65,19 @@ The percentage time gain from the record fetch.
 |---:|---:|---:|---:|
 |1%|6%|9%|20%
 
-The test was excecuted using jmh 1.5.1 on a i5 Ivy Bridge with 6GB of RAM, Ubuntu, Mysql 5.6, Java 8, SFM 1.4.1, Jooq 3.4.4.
+The test was executed using jmh 1.5.1 on a i5 Ivy Bridge with 6GB of RAM, Ubuntu, Mysql 5.6, Java 8, SFM 1.4.1, Jooq 3.4.4.
 
 # What about the property mapping
 
 On top of the performance gain SFM offer a very flexible [mapping strategy](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Property-Mapping).
 
+Including :
 * Constructor injection
 * Object in object injection
 * array/List mapping
 * not boxing for primitives
 
-the following query for example will be map without configuration to the following object structure :
+the following query for example will be mapped without configuration to the following object structure :
 
 ```sql
 select id, firstname, lastname,
@@ -100,3 +101,9 @@ class PostCode {
     }
 }
 ```
+
+# To finish
+
+SimpleFlatMapper is a new library but it's goal it to be focus on the mapping of flat structure to object. It aims at making your life easier. The best way it can do that is with your feedbacks so give it a try and don't hesitate to ask question.
+
+Also have a look at the [Csv Parser DSL](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvParser). If you have to parse csv like flat file it might makes your life easier;
