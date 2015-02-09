@@ -67,8 +67,34 @@ The percentage time gain from the record fetch.
 
 The test was excecuted using jmh 1.5.1 on a i5 Ivy Bridge with 6GB of RAM, Ubuntu, Mysql 5.6, Java 8, SFM 1.4.1, Jooq 3.4.4.
 
-# Summary
+# What about the property mapping
 
-..... TBC
+On top of the performance gain SFM offer a very flexible [mapping strategy](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Property-Mapping).
 
+* Constructor injection
+* Object in object injection
+* array/List mapping
+* not boxing for primitives
 
+the following query for example will be map without configuration to the following object structure :
+
+```sql
+select id, firstname, lastname, address_0_postcode, address_0_street, address_0_country, address_1_postcode
+```
+
+```java
+class Person {
+    String firstname;
+    String lastname;
+    Address[] addresses;
+}
+class Address {
+    PostCode postCode;
+    String street;
+    String country;
+}
+class PostCode {
+    PostCode(String str){
+    }
+}
+```
