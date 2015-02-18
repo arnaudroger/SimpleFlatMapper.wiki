@@ -9,13 +9,29 @@
 It also provides one of the fastest [csv parser](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvParser) available.
 
 ## v1.5.4
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.5.4)
+
+* fix bug on csv parser with last cell if contains only one char
+* better support for direct read type as root - String, Enum etc ...-
+* 1-N support on jdbc mapper for setter and field injection path
 
 ## v1.5.3
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.5.3)
+* support for easier generic type resolving with TypeReference support
+* better toString output on columnDefinition, column keys and mapper
 
 ## v1.5.2
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.5.2)
 
+* add tuples for 2 to 32
+* better signature for row handler
 
 ## v1.5.1
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.5.1)
+
+* Better generic support for TypeVariable
+* add support for ignore
+* add forEach on CsvParser DSL
 
 ## v1.5.0
 [Issues 1.5.0](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=is%3Aissue+milestone%3A1.5.0)
