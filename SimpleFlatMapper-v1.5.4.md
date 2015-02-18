@@ -14,6 +14,15 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 * fix bug on csv parser with last cell if contains only one char
 * better support for direct read type as root - String, Enum etc ...-
 * 1-N support on jdbc mapper for setter and field injection path
+```java
+JdbcMapper<ProfessorField> mapper = JdbcMapperFactory.newInstance()
+    .newBuilder(ProfessorField.class)
+    .addMapping("id")
+    .addMapping("name")
+    .addMapping("students_id")
+    .addMapping("students_name")
+    .joinOn("id");
+```
 
 ## v1.5.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.5.3)
