@@ -1,6 +1,6 @@
 [SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper) provides fast and easy to use mapper for
 
-- [ResultSet aka micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper)
+- [ResultSet aka micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper) now with 1-n support!
 - [Csv](src/main/java/org/sfm/csv)
 - [Jooq](src/main/java/org/sfm/jooq)
 - [SpringJdbcTemplate](src/main/java/org/sfm/jdbc/spring)
@@ -12,7 +12,26 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.6.0)
 
 * 1-n-m join support with null detection
+```java
+JdbcMapper<Professor> mapper = 
+    JdbcMapperFactory
+        .newInstance()
+        .addKeys("id", "students_id") // specify the keys to aggregate on and detect null
+        .newMapper(Professor.class);
+```
 * inheritance support
+```java
+        JdbcMapper<JoinJdbcMapperTest.Person> mapper =
+                JdbcMapperFactoryHelper.asm()
+                .addKeys("id", "students_id")
+                .<JoinJdbcMapperTest.Person>newDiscriminator("person_type")
+                .when("student", JoinJdbcMapperTest.StudentGS.class)
+                        .addMapping("person_type")
+                        .addMapping("id")
+                        .addMapping("name")
+                .when("professor", JoinJdbcMapperTest.ProfessorGS.class)
+                .mapper();
+```
 * some bug fixes 
 
 ## v1.5.4
