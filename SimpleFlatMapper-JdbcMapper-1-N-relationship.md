@@ -35,3 +35,6 @@ Also what we are able to do is identify null object. For the following row
 
 The mapper would have return a professor with one student in it with null values. But because we define the student key it now returns a professor with an empty list of students.
 
+Note that the simple flat mapper can handle any number of join that way. It also possible to specify multiple field as key. The only current limitation is that the keys needs to be at the same level of the object, there is a ticket in the backlog to make it more flexible.
+
+
