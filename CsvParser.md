@@ -83,7 +83,7 @@ try (FileReader reader : new FileReader(myfile)) {
     CsvParser
         .separator('\t').quote('\'')
         .mapTo(String.class, Date.class, MyObject.class)
-        .headers("elt0", "elt1", "elt2)
+        .headers("elt0", "elt1", "elt2")
         .stream(reader)
         .forEach(System.out::println);
 }
@@ -96,7 +96,7 @@ try (FileReader reader : new FileReader(myfile)) {
     CsvParser
         .separator('\t').quote('\'')
         .mapTo(String.class, Date.class, MyObject.class)
-        .overrideHeaders("elt0", "elt1", "elt2)
+        .overrideHeaders("elt0", "elt1", "elt2")
         .stream(reader)
         .forEach(System.out::println);
 }
