@@ -11,7 +11,7 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 ## v1.6.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.6.0)
 
-* 1-n-m join support with null detection
+* [1-n-m join support with null detection](https://github.com/arnaudroger/SimpleFlatMapper/wiki/SimpleFlatMapper-JdbcMapper-1-N-relationship)
 ```java
 JdbcMapper<Professor> mapper = 
     JdbcMapperFactory
