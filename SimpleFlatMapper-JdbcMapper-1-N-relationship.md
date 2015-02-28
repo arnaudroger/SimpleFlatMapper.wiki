@@ -15,7 +15,16 @@ for the following rows
 |1|professor1|10|student1|
 |1|professor1|20|student2|
 
-the JdbcMapper will return 2 professors with 1 students each. But from 1.6.0 if you define the column "id" as a key.
+the JdbcMapper will return 2 professors with 1 students each. 
+
+```
+0 Professor1 
+  Students[] { Student1 }
+1 Professor1 
+  Students[] { Student2 }
+```
+
+But from 1.6.0 if you define the column "id" as a key.
 
 ```java 
 JdbcMapper<Professor> mapper 
@@ -27,6 +36,11 @@ JdbcMapper<Professor> mapper
 
 then the mapper will return 1 professor with 2 students.
 
+```
+0 Professor1 
+  Students[] { Student1, Student2 }
+```
+
 Also what we are able to identify null object. For the following row
 
 |id|name|students_id|students_name|
@@ -35,6 +49,15 @@ Also what we are able to identify null object. For the following row
 
 The mapper will now return a professor with an empty list of students instead of a student with null values.
 
+```
+0 Professor1 
+  Students[] { Student1 { id:null, name :null} }
+```
+vs 
+```
+0 Professor1 
+  Students[] { }
+```
 Note that the simple flat mapper can handle any number of join that way. It also possible to specify multiple field as key. The only current limitation is that the keys needs to be at the same level of the object, there is a ticket in the backlog to make it more flexible.
 
 
