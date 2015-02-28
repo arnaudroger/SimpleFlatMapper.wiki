@@ -1,4 +1,4 @@
-Since version [1.6.0](https://github.com/arnaudroger/SimpleFlatMapper/wiki/SimpleFlatMapper-v1.6.0) it is possible to map 1-N relationship without getting multiple rows return for the master of the relationship.
+Since version [1.6.0](https://github.com/arnaudroger/SimpleFlatMapper/wiki/SimpleFlatMapper-v1.6.0) it is possible to map 1-N relationship and aggregating the N into a list in the 1.
 
 ie.  
 
@@ -27,13 +27,13 @@ JdbcMapper<Professor> mapper
 
 then the mapper will return 1 professor with 2 students.
 
-Also what we are able to do is identify null object. For the following row
+Also what we are able to identify null object. For the following row
 
 |id|name|students_id|students_name|
 |---|---|---|---|
 |1|professor1|null|null|
 
-The mapper would have return a professor with one student in it with null values. But because we define the student key it now returns a professor with an empty list of students.
+The mapper will now return a professor with an empty list of students instead of a student with null values.
 
 Note that the simple flat mapper can handle any number of join that way. It also possible to specify multiple field as key. The only current limitation is that the keys needs to be at the same level of the object, there is a ticket in the backlog to make it more flexible.
 
