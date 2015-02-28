@@ -78,6 +78,7 @@ try (FileReader reader : new FileReader(myfile)) {
 ```
 ## specify headers manually 
 
+```java
 try (FileReader reader : new FileReader(myfile)) {
     CsvParser
         .separator('\t').quote('\'')
@@ -86,9 +87,11 @@ try (FileReader reader : new FileReader(myfile)) {
         .stream(reader)
         .forEach(System.out::println);
 }
+```
 
 ## override file headers 
 
+```java
 try (FileReader reader : new FileReader(myfile)) {
     CsvParser
         .separator('\t').quote('\'')
@@ -97,7 +100,7 @@ try (FileReader reader : new FileReader(myfile)) {
         .stream(reader)
         .forEach(System.out::println);
 }
-
+```
 
 ## customised date format
 
