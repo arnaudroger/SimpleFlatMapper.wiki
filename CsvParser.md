@@ -76,6 +76,28 @@ try (FileReader reader : new FileReader(myfile)) {
 }
 
 ```
+## specify headers manually 
+
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .separator('\t').quote('\'')
+        .mapTo(String.class, Date.class, MyObject.class)
+        .headers("elt0", "elt1", "elt2)
+        .stream(reader)
+        .forEach(System.out::println);
+}
+
+## override file headers 
+
+try (FileReader reader : new FileReader(myfile)) {
+    CsvParser
+        .separator('\t').quote('\'')
+        .mapTo(String.class, Date.class, MyObject.class)
+        .overrideHeaders("elt0", "elt1", "elt2)
+        .stream(reader)
+        .forEach(System.out::println);
+}
+
 
 ## customised date format
 
