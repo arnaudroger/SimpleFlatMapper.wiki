@@ -28,6 +28,14 @@ JdbcMapper<MyObject> mapper =
 				.addMapping("year_started").mapper();
 ```
 
+# 1-N relationship
+
+[See Page](https://github.com/arnaudroger/SimpleFlatMapper/wiki/SimpleFlatMapper-JdbcMapper-1-N-relationship)
+```
+JdbcMapper<MyObject> mapper = 
+    JdbcMapperFactory.newInstance().addKeys("id").newMapper(MyObject.class);
+```
+
 # Custom Reader
 
 If you are not happy with the way the mapper get the value from the result set you can provide your own Getter<ResultSet, P> either on the factory attached to the column name or on the builder for a static mapping.
