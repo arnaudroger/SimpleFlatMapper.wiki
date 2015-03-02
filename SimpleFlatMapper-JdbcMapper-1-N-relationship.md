@@ -55,6 +55,20 @@ vs
 0 : Professor1 { Students[] }
 ```
 
-Note that the simple flat mapper can handle any number of join that way. It also possible to specify multiple field as key. The only current limitation is that the keys needs to be at the same level of the object, there is a ticket in the backlog to make it more flexible.
+Note that the simple flat mapper can handle any number of join that way. It also possible to specify multiple field as key and to use a tuple as a root if the Professor object does not have a students list.
+
+```sql
+select p.id as 0_id, p.name as 0_name, s.id as 1_id, s.name as 1_name
+from professor p, students s
+where p.id = s.professor_id (+)
+order by p.id
+```
+```java
+JdbcMapper<Tuple2<Professor, List<Student>>> mapper 
+   = JdbcMapperFactory
+        .newIntance()
+        .addKeys("0_id", "1_id")
+        .newMapper(new TypeReference<Tuple2<Professor, List<Student>>>(){});
+```
 
 
