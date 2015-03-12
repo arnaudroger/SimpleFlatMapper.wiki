@@ -1,10 +1,11 @@
 [SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper) provides fast and easy to use mapper for
 
 - [ResultSet aka micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper) now with 1-n support!
-- [Csv](src/main/java/org/sfm/csv)
+- [Csv](src/main/java/org/sfm/csv) now with 1-n support!
 - [Jooq](src/main/java/org/sfm/jooq)
 - [SpringJdbcTemplate](src/main/java/org/sfm/jdbc/spring)
 - [QueryDSL](src/main/java/org/sfm/querydsl)
+
 
 It also provides one of the fastest [csv parser](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvParser) available.
 
