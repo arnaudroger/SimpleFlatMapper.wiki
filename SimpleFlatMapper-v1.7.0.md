@@ -11,8 +11,32 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 ## v1.7.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.7.0)
 
+* 1-n join on Csv Mapper
+* [jOOL tuple](https://github.com/jOOQ/jOOL) support
+* [fasttuple](https://github.com/boundary/fasttuple) support
+* fix key predicate composition definition
+
 ## v1.6.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.6.1)
+
+* 1-n join with tuple as root
+```java
+JdbcMapper<Tuple2<Professor, List<Student>>> mapper = 
+    JdbcMapperFactory
+        .newInstance()
+        .addKeys("0_id", "1_id") // specify the keys to aggregate on and detect null
+        .newMapper(new TypeReference<Tuple2<Professor, List<Student>>>() {});
+```
+* allow predicate on key to decide on the level it applies to.
+```java
+        JdbcMapper<Person> mapper = JdbcMapperFactory.newInstance()
+                .addColumnDefinition( 
+                    (key) -> key.getIndex() <= 2,
+                    FieldMapperColumnDefinition.<JdbcColumnKey, ResultSet>key(
+                            (pm) -> pm.getPath().startsWith("key.")
+                ))
+                .newMapper(Person.class);
+```
 
 ## v1.6.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.6.0)
