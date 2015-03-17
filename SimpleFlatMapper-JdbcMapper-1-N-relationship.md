@@ -58,7 +58,7 @@ vs
 Note that the simple flat mapper can handle any number of join that way. It also possible to specify multiple field as key and to use a tuple as a root if the Professor object does not have a students list.
 
 ```sql
-select p.id as e0_id, p.name as e0_name, s.id as e1_id, s.name as e1_name
+select p.id as p_id, p.name as p_name, s.id as s_id, s.name as s_name
 from professor p, students s
 where p.id = s.professor_id (+)
 order by p.id
@@ -67,7 +67,7 @@ order by p.id
 JdbcMapper<Tuple2<Professor, List<Student>>> mapper 
    = JdbcMapperFactory
         .newIntance()
-        .addKeys("e0_id", "e1_id")
+        .addKeys("p_id", "s_id")
         .newMapper(new TypeReference<Tuple2<Professor, List<Student>>>(){});
 ```
 
