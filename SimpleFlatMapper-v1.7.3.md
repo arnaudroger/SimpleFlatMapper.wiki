@@ -12,8 +12,20 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 ## v1.7.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.7.3)
 
+* use speculative match on tuple and list, if no index are present will try map the prefix to the first available index
+```
+p_id, p_name, s_id, s_name
+```
+for a Tuple2 p will be associated to the first element and s to the second.
+* does not wrap non runtime exception anymore use erasure trick to pass them through
+* change all the package to optional in maven config, and made asm non optional
+
+
 ## v1.7.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.7.2)
+
+* fix issue with constructor injection and no asm
+* check for null getter only if keys are defined
 
 ## v1.7.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.7.0)
