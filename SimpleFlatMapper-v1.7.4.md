@@ -13,8 +13,8 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.7.4)
 
 * better csv mapper performance even for non asm
-* use asm csv handler see [#116](https://github.com/arnaudroger/SimpleFlatMapper/issues/116) benchmark results
-
+* use asm csv handler see [#116](https://github.com/arnaudroger/SimpleFlatMapper/issues/116) benchmark results* 
+* beef up javadoc
 
 ## v1.7.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.7.3)
