@@ -1,6 +1,7 @@
 See [orm-benchmarks](https://github.com/arnaudroger/orm-benchmark) for benchmark sources and results.
 
 Ran with 1.7.6 the 30th of March 2015, Java 8, in memory HsqlDb.
+Roma was run but mapping was wrong so I had to discard the results.
 
 In mem HsqlDb
 -------
