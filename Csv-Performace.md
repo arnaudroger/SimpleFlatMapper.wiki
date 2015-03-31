@@ -24,3 +24,6 @@ The lower the better.
 % Difference from ReadSfmCsvParserCC Average Time, the lower the better
 ![Average time difference to ReadSfmCsvParserCC](https://raw.githubusercontent.com/arnaudroger/orm-benchmark/master/src/main/resources/graphs/java8-csv-parser-mapper.png)
 
+* ReadSfmCsvParserCC is the parser plug directly on the reader using a cell consumer
+* ReadSfmCsvMapperFinal uses constructor injection.
+
