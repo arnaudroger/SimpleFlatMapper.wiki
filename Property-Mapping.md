@@ -43,11 +43,11 @@ If no index is found it will try to find a empty index where the element has not
 # Injection 
 The property mapping will look for a injection vector in the following order
 
-1. Constructor Injection
+1. Constructor/Factory method Injection
 2. Setter Injection
 3. Field Injection
 
-final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters except for one parameter constructors.
+final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters from the debug symbol. 
 
 # Property Finder
 
