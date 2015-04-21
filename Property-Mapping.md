@@ -48,6 +48,19 @@ my_list_id, my_list_0_name, my_list_name will map to
 * myList[0].name
 * myList[1].name
 
+# Optional 
+
+Optional properties are also supported.
+
+the column name will map to 
+
+'''
+MyObject
+ - Optional<String> name
+'''
+
+if name is null it will create a empty optional.
+
 # Injection 
 The property mapping will look for a injection vector in the following order
 
