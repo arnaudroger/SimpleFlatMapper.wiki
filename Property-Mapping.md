@@ -40,6 +40,14 @@ Tuples work in the same way as list/array but the size is limited and the types 
 
 If no index is found it will try to find a empty index where the element has not been injected the property yet.
 
+ie
+
+my_list_id, my_list_0_name, my_list_name will map to 
+
+* myList[0].id
+* myList[0].name
+* myList[1].name
+
 # Injection 
 The property mapping will look for a injection vector in the following order
 
