@@ -54,10 +54,10 @@ Optional properties are also supported.
 
 the column name will map to 
 
-'''
+```
 MyObject
  - Optional<String> name
-'''
+```
 
 if name is null it will create a empty optional.
 
@@ -69,6 +69,18 @@ The property mapping will look for a injection vector in the following order
 3. Field Injection
 
 final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters from the debug symbol. 
+
+# Customise the property matching
+
+Can inject your own [PropertyNameMatcherFactory](http://arnaudroger.github.io/SimpleFlatMapper/javadoc/index.html?org/sfm/reflect/meta/class-use/PropertyNameMatcher.html) that will return your own implementation of [PropertyNameMatcher](http://arnaudroger.github.io/SimpleFlatMapper/javadoc/index.html?org/sfm/reflect/meta/class-use/PropertyNameMatcher.html) in the mapper factory.
+
+ie to use have exact and case sensitive match 
+
+```
+CsvMapperFactory.newInstance().propertyNameMatcherFactory(
+new DefaultPropertyNameMatcherFactory(true, true)
+);
+```
 
 # Property Finder
 
