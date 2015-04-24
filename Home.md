@@ -1,6 +1,6 @@
 - [JdbcMapper](JdbcMapper)
 - [CsvMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/csv)
-- [Jooq Integration](SFM-Integration-in-Jooq)
+- [Jooq Integration](SFM-Integration-with-Jooq-faster-object-mapping)
 - [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
 - [Jdbc Benchmark Mysql](Jdbc-Performance-Local-Mysql), [In Memory HsqlDb](Jdbc-Performance-In-Memory-HsqlDb)
 - [Csv Benchmark](Csv-Performance)
