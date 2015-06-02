@@ -2,6 +2,7 @@
 
 - [Micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper) now with 1-n support!
 - [Csv Mapper](src/main/java/org/sfm/csv) now with 1-n support!
+- [POI Excel Mapper](src/main/java/org/sfm/poi) now with 1-n support!
 - [Jooq Record Mapper](src/main/java/org/sfm/jooq)
 - [Spring JdbcTemplate](src/main/java/org/sfm/jdbc/spring)
 - [QueryDSL](src/main/java/org/sfm/querydsl)
