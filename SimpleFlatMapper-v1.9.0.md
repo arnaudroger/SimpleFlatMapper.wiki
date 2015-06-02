@@ -1,11 +1,11 @@
 [SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper) provides fast and easy to use mapper for
 
 - [Micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper) now with 1-n support!
-- [Csv Mapper](src/main/java/org/sfm/csv) now with 1-n support!
-- [POI Excel Mapper](src/main/java/org/sfm/poi) now with 1-n support!
-- [Jooq Record Mapper](src/main/java/org/sfm/jooq)
-- [Spring JdbcTemplate](src/main/java/org/sfm/jdbc/spring)
-- [QueryDSL](src/main/java/org/sfm/querydsl)
+- [Csv Mapper](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/csv) now with 1-n support!
+- [POI Excel Mapper](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/poi) now with 1-n support!
+- [Jooq Record Mapper](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jooq)
+- [Spring JdbcTemplate](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
+- [QueryDSL](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/querydsl)
 
 
 It also provides one of the fastest [csv parser](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvParser) available.
