@@ -2,7 +2,7 @@
 
 - [Micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper) now with 1-n support!
 - [Csv Mapper](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/csv) now with 1-n support!
-- [POI Excel Mapper](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/poi) now with 1-n support!
+- [POI Excel Mapper](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Excel-Mapper) now with 1-n support!
 - [Jooq Record Mapper](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jooq)
 - [Spring JdbcTemplate](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
 - [QueryDSL](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/querydsl)
