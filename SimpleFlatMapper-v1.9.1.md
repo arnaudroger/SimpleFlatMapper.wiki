@@ -10,6 +10,10 @@
 
 It also provides one of the fastest [csv parser](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvParser) available.
 
+## v1.9.1
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.9.1)
+* fix concurrency bug on join and discriminator mapper.
+
 ## v1.9.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.9.0)
 * excel POI support see [javadoc](http://arnaudroger.github.io/SimpleFlatMapper/1.9.0/org/sfm/poi/package-summary.html) 
