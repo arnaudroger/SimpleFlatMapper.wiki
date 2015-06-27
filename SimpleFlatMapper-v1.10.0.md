@@ -13,10 +13,10 @@ It also provides one of the fastest [csv parser](https://github.com/arnaudroger/
 ## v1.10.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.10.0)
 * add csv writer
-
+```java
     CsvWriter<DbObject> csvWriter = CsvWriter.from(DbObject.class).to(writer);
     csvWriter.append(obj1);
-
+```
 ## v1.9.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A1.9.1)
 * fix concurrency bug on join and discriminator mapper.
