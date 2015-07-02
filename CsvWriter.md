@@ -13,7 +13,10 @@
 # Manually specifying columns
 
 ```java
-    CsvWriter.CsvWriterDSL<DbObject> dsl = CsvWriter.from(DbObject.class).columns("id", "name", "email");
+    CsvWriter.CsvWriterDSL<DbObject> dsl = 
+        CsvWriter
+            .from(DbObject.class)
+            .columns("id", "name", "email");
     try (FileWriter writer = new FileWriter("test.csv")) {
         CsvWriter<DbObject> csvWriter = dsl.to(writer);
         csvWriter.append(obj1);
