@@ -1,11 +1,20 @@
+# Common
+- [Property Mapping](Property-Mapping)
+
+# Database
 - [JdbcMapper](JdbcMapper)
-- [CsvMapper](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/csv)
-- [Csv Parser](CsvParser)
-- [Csv Writer](CsvWriter)
-- [Excel Mapper](Excel-Mapper)
 - [Jooq Integration](SFM-Integration-with-Jooq-faster-object-mapping)
 - [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
+
+# Csv
+- [Csv Parser](CsvParser)
+- [Csv Mapper](CsvParser#with-csvmapper)
+- [Csv Writer](CsvWriter)
+- [Excel Mapper](Excel-Mapper)
+
+# Benchmarks
 - [Jdbc Benchmark Mysql](Jdbc-Performance-Local-Mysql), [In Memory HsqlDb](Jdbc-Performance-In-Memory-HsqlDb)
 - [Csv Benchmark](Csv-Performance)
-- [Property Mapping](Property-Mapping)
+
+# Others
 - [Me, Myself and ORM](Why-extended-version)
