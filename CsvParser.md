@@ -27,9 +27,9 @@ try (FileReader reader : new FileReader(myfile)) {
 ## Java 6
 
 ```java
-FileReader input =  new FileReader(myfile);
+FileReader reader =  new FileReader(myfile);
 try {
-    Iterator<String[]> it = CsvParser.skip(2).iterator(input);
+    Iterator<String[]> it = CsvParser.skip(2).iterator(reader);
     while (it.hasNext()) {
         System.out.println(Arrays.toString(it.next()));
     }
