@@ -1,6 +1,6 @@
 # Quick Start
 
-Java 8 
+## Java 8 
 ```java
 
 try (FileReader reader : new FileReader(myfile)) {
@@ -13,7 +13,7 @@ try (FileReader reader : new FileReader(myfile)) {
 
 ```
 
-Java 7
+## Java 7
 
 ```java
 try (FileReader reader : new FileReader(myfile)) {
@@ -21,6 +21,20 @@ try (FileReader reader : new FileReader(myfile)) {
     while(it.hasNext()) {
         System.out.println(Arrays.toString(it.next()));
     }
+}
+```
+
+## Java 6
+
+```java
+FileReader input =  new FileReader(myfile);
+try {
+    Iterator<String[]> it = CsvParser.skip(2).iterator(input);
+    while (it.hasNext()) {
+        System.out.println(Arrays.toString(it.next()));
+    }
+} finally {
+    input.close();
 }
 ```
 
