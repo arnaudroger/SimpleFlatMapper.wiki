@@ -66,7 +66,7 @@ order by p.id
 ```java
 JdbcMapper<Tuple2<Professor, List<Student>>> mapper 
    = JdbcMapperFactory
-        .newIntance()
+        .newInstance()
         .addKeys("p_id", "s_id")
         .newMapper(new TypeReference<Tuple2<Professor, List<Student>>>(){});
 ```
