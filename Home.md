@@ -4,7 +4,7 @@
 # Database
 - [JdbcMapper](JdbcMapper)
 - [Jooq Integration](SFM-Integration-with-Jooq-faster-object-mapping)
-- [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/src/main/java/org/sfm/jdbc/spring)
+- [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/sfm-springjdbc)
 
 # Csv
 - [Csv Parser](CsvParser)
