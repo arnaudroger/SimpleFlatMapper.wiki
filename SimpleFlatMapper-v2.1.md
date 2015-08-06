@@ -3,9 +3,9 @@
 ## v2.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.1)
 * Datastax
-** User Defined Type support
-** List/Set/Mapper support
-** Tuple support
+ * User Defined Type support
+ * List/Set/Mapper support
+ * Tuple support
 
 ## v2.0
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.0.0)
