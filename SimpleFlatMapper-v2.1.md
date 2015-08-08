@@ -1,8 +1,13 @@
-[SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper) provides fast and easy to use mappers
+[SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes) provides fast and easy to use mappers
+
+* [Datastax](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/sfm-datastax)
+* [CsvWriter](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvWriter)
+
+[More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
 ## v2.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.1)
-* Datastax
+* [Datastax](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/sfm-datastax)
  * User Defined Type support
  * List/Set/Mapper support
  * Tuple support
