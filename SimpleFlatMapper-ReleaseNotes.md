@@ -5,6 +5,13 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.4
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.4)
+
+
+## v2.3
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.3)
+
 ## v2.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.2)
 * datastax UUID <-> String
