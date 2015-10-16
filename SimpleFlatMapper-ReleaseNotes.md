@@ -7,10 +7,13 @@
 
 ## v2.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.4)
-
+- static constant value for mapper to flat structure
+- better object metadata building
 
 ## v2.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.3)
+- map object to PreparedStatement
+- map object to Datastax PreparedStatement
 
 ## v2.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.2)
