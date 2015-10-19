@@ -4,6 +4,9 @@
 * [CsvWriter](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvWriter)
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
+## v2.4.1
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.4.1)
+- fix bug in jooq record mapper provider
 
 ## v2.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.4)
