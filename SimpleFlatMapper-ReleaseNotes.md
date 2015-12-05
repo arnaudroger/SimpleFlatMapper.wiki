@@ -11,9 +11,11 @@
 
 ## v2.5.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5.2)
+- Add support for array of SqlParameterSource for batch update
 
 ## v2.5.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5.1)
+- add support for custom def on SqlParameterSource
 
 ## v2.5
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5)
