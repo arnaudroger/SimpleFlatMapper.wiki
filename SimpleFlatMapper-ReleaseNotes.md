@@ -5,6 +5,16 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.5.3
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5.3)
+- Fix asm linkage error on object with synthetic method
+
+## v2.5.2
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5.2)
+
+## v2.5.1
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5.1)
+
 ## v2.5
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5)
 - add support for spring SqlParameterSource
