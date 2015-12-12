@@ -5,6 +5,10 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.5.5
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5.5)
+- Allow sfm bundle to see asm to be able to figure out constructor param name 
+
 ## v2.5.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.5.4)
 - Fix mapper injector list index issue
