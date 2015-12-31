@@ -5,6 +5,12 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+
+## v2.6.1
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.1)
+- try to match param of the constructor with a getter when asm not present
+- add crud support
+
 ## v2.6
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6)
 - Read csv from file
