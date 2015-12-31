@@ -68,7 +68,7 @@ The property mapping will look for a injection vector in the following order
 2. Setter Injection
 3. Field Injection
 
-final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters from the debug symbol. 
+final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters from the debug symbol. If not present then it falls on more expensive strategy on injecting a value through a the constructor and looking for a getter that returns the same value.
 
 # Customise the property matching
 
