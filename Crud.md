@@ -1,7 +1,9 @@
+# Crud on mapped object
+
 It is now possible to create a Crud object from the metadata in the database.
 You will need to provide 
- - the target object type
- - the key type
+ - the target object type - needs to match the table
+ - the key type - needs to match the primary keys of the table
  - a connection to the db
  - the table name the object is mapped too.
 
@@ -21,4 +23,13 @@ crud.update(connection, object);
 crud.delete(connection, object.getId());
 
 ```
+## Generated keys
+
+it is possible to get a callback with the value of the generated key.
+
+```java
+crud.create(connection, object, (key) -> object.setId(key));
+```
+
+
 see [CrudTest](https://github.com/arnaudroger/SimpleFlatMapper/blob/master/sfm/src/test/java/org/sfm/jdbc/CrudTest.java) for more samples
