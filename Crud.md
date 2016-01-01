@@ -17,8 +17,8 @@ Crud<DbObject, Long> crud =
 
 crud.create(connection, object);
 crud.read(connection, object.getId());
-crud.update(object);
-crud.delete(object.getId());
+crud.update(connection, object);
+crud.delete(connection, object.getId());
 
 ```
 see [CrudTest](https://github.com/arnaudroger/SimpleFlatMapper/blob/master/sfm/src/test/java/org/sfm/jdbc/CrudTest.java) for more samples
