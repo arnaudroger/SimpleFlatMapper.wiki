@@ -5,6 +5,9 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.6.2
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.2)
+- crud support auto increment column
 
 ## v2.6.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.1)
