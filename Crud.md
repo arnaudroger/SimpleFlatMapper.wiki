@@ -16,7 +16,7 @@ Crud<DbObject, Long> crud =
         .table(connection, "mytable");
 
 crud.create(connection, object);
-crud.read(connection, object.getId());
+crud.read  (connection, object.getId());
 crud.update(connection, object);
 crud.delete(connection, object.getId());
 
