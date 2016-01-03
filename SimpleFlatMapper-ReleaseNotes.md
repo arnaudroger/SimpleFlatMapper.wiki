@@ -5,6 +5,11 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.6.4
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.4)
+- crud fix issue when generating queries for composite keys
+- crud support batch create, update, read, delete using jdbc batching
+
 ## v2.6.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.3)
 - crud fix npe issue with generated keys but no consumer
