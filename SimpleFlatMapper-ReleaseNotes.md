@@ -5,6 +5,11 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.6.5
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.5)
+- csv parser bug when unescaping a "" return " instead empty string fixed
+- crud support mysql specific batch insert multiple values
+
 ## v2.6.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.4)
 - crud fix issue when generating queries for composite keys
