@@ -22,6 +22,8 @@ crud.read  (connection, object.getId());
 crud.update(connection, object);
 crud.delete(connection, object.getId());
 
+crud.createOrUpdate(connection, object);
+
 ```
 ## Generated keys
 
