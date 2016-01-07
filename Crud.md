@@ -24,6 +24,16 @@ crud.delete(connection, object.getId());
 
 crud.createOrUpdate(connection, object);
 
+List<DbObject> objects = ...;
+List<Long> keys = ...;
+
+crud.create(connection, objects);
+crud.read  (connection, keys, new ListCollectorHandler<>()).getList();
+crud.update(connection, objects);
+crud.delete(connection, keys);
+
+crud.createOrUpdate(connection, objects);
+
 ```
 ## Generated keys
 
