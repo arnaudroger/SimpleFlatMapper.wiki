@@ -11,32 +11,32 @@
 
 ## v2.7
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7)
-- crud upsert support for mysql
-- crud upsert support for postgresql
-- crud batch insert/upsert uses insert multiple rows
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) upsert support for mysql
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) upsert support for postgresql
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) batch insert/upsert uses insert multiple rows
 
 ## v2.6.5
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.5)
 - csv parser bug when unescaping a "" return " instead empty string fixed
-- crud support mysql specific batch insert multiple values
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) support mysql specific batch insert multiple values
 
 ## v2.6.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.4)
-- crud fix issue when generating queries for composite keys
-- crud support batch create, update, read, delete using jdbc batching
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) fix issue when generating queries for composite keys
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) support batch create, update, read, delete using jdbc batching
 
 ## v2.6.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.3)
-- crud fix npe issue with generated keys but no consumer
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) fix npe issue with generated keys but no consumer
 
 ## v2.6.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.2)
-- crud support auto increment column
+- [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) support auto increment column
 
 ## v2.6.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6.1)
 - try to match param of the constructor with a getter when asm not present
-- add crud support
+- add [crud](https://github.com/arnaudroger/SimpleFlatMapper/wiki/Crud) support
 
 ## v2.6
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.6)
