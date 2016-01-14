@@ -4,6 +4,11 @@
 * [CsvWriter](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvWriter)
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
+
+## v2.7.2
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.2)
+- [datastax crud integration](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/sfm-datastax#crud)
+
 ## v2.7.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.1)
 - [spring crud integration](https://github.com/arnaudroger/SimpleFlatMapper/blob/master/sfm-springjdbc/src/test/java/org/sfm/jdbc/spring/JdbcTemplateCrudTest.java)
