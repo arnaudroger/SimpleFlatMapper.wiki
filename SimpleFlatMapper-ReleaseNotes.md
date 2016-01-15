@@ -5,6 +5,11 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.7.3
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.3)
+- add ttl and time out to datastax crud
+- make it easier to customise CellWriter in CsvWriter DSL
+
 ## v2.7.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.2)
 - [datastax crud integration](https://github.com/arnaudroger/SimpleFlatMapper/tree/master/sfm-datastax#crud)
