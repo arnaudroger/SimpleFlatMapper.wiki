@@ -5,6 +5,14 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.7.4
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.4)
+- static method with generic type fix
+- datastax crud support @table
+- datastax mapping support @column
+- jdbc crud support @table
+- table name lookup
+
 ## v2.7.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.3)
 - add ttl and time out to datastax crud
