@@ -5,6 +5,11 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.7.5
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.5)
+- remove need for joda time runtime dep for PreparedStatement injection
+- support java8 -parameters
+
 ## v2.7.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.4)
 - static method with generic type fix
