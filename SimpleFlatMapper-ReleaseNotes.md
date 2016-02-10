@@ -5,6 +5,12 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.7.6
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.6)
+- support UUID for jdbc mapper ResultSet/PreparedStatement
+- support UUID for csv mapper
+- support Custom setter for PreparedStatement setter
+
 ## v2.7.5
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.5)
 - remove need for joda time runtime dep for PreparedStatement injection
