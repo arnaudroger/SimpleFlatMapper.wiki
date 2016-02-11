@@ -5,6 +5,11 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.8
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8)
+- support Builder pattern for instantiation
+- allow to specify instatiator Method or Builder Constractor or factory method
+
 ## v2.7.6
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.7.6)
 - support UUID for jdbc mapper ResultSet/PreparedStatement
