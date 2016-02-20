@@ -64,9 +64,34 @@ if name is null it will create a empty optional.
 # Injection 
 The property mapping will look for a injection vector in the following order
 
-1. Constructor/Factory method Injection
-2. Setter Injection
-3. Field Injection
+## Constructor/Factory method Injection
+### Factory method
+Sfm looks for static method for which the return type is that same as the expected type.
+```java
+class MyClass {
+   public static MyClass of(String val, int index) {
+   ...
+   }
+}
+```
+## Setter Injection
+## Field Injection
+## Builder Pattern
+Sfm will look for a static method that return a type that will return the builder. A builder needs to have a method that instantiate the targeted class and have a setter method that modify the builder or return a new version of the builder.
+
+```java
+class MyClass {
+   public static MyClassBuilder builder {
+   ...
+   }
+
+   public static class MyClassBuilder {
+        MyClassBuilder value(String value) {}
+        MyClassBuilder index(int value) {}
+        MyClass builde() {}
+   }
+}
+```
 
 final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters from the debug symbol. If not present then it falls on more expensive strategy on injecting a value through a the constructor and looking for a getter that returns the same value.
 
