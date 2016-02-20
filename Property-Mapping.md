@@ -96,8 +96,8 @@ class MyClass {
 It is also possible to manually specify the method/constructor to instantiate the builder.
 
 ```java 
-csvMapperFactory.newMapper(
-    csvMapperFactory.getClassMetaWithExtraInstantiator(
+mapperFactory.newMapper(
+    mapperFactory.getClassMetaWithExtraInstantiator(
         IClass.class, 
         IClassFactory.class.getMethod("of", String.class)));
 ```
