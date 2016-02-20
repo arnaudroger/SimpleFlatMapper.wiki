@@ -99,7 +99,7 @@ It is also possible to manually specify the method/constructor to instantiate th
 mapperFactory.newMapper(
     mapperFactory.getClassMetaWithExtraInstantiator(
         IClass.class, 
-        IClassFactory.class.getMethod("of", String.class)));
+        IClassBuilder.class.getConstructor()));
 ```
 
 ## finals 
