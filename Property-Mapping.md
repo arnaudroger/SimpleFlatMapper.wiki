@@ -93,6 +93,16 @@ class MyClass {
 }
 ```
 
+It is also possible to manually specify the method/constructor to instantiate the builder.
+
+```java 
+csvMapperFactory.newMapper(
+    csvMapperFactory.getClassMetaWithExtraInstantiator(
+        IClass.class, 
+        IClassFactory.class.getMethod("of", String.class)));
+```
+
+## finals 
 final field semantic is respected. The constructor injection will need the asm library to extract the name of the parameters from the debug symbol. If not present then it falls on more expensive strategy on injecting a value through a the constructor and looking for a getter that returns the same value.
 
 # Customise the property matching
