@@ -1,6 +1,6 @@
 # Why ?
 
-When mapping from an object to a target - ie. PreparedStatement - sfm could not find a sette on the target that can take the type of the property.
+When mapping from an object to a target - ie. PreparedStatement - sfm could not find a setter on the target that can take the type of the property.
 
 # Then what?
 
