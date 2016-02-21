@@ -36,4 +36,4 @@ You will need to provide a custom getter to the framework that will build the sp
             .addMapping("bar").mapper();
 
 ```
-[More details](https://github.com/arnaudroger/SimpleFlatMapper/blob/master/sfm/src/test/java/org/sfm/samples/CsfmGetterNotFound.java)
+[More details](https://github.com/arnaudroger/SimpleFlatMapper/blob/master/sfm/src/test/java/org/sfm/samples/CsfmGetterNotFoundTest.java)
