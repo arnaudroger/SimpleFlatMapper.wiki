@@ -5,6 +5,15 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.8.2
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.2)
+- better handling of value object reading and writing
+- joda/java time support for datastax PS setter
+
+## v2.8.1
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.1)
+- perf improvement for dynamic mapppers
+
 ## v2.8
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8)
 - support Builder pattern for instantiation
