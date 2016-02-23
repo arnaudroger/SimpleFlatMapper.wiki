@@ -5,6 +5,12 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+
+## v2.8.3
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.3)
+- fix some error reporting for csv
+- support value object deflation for crud
+
 ## v2.8.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.2)
 - better handling of value object reading and writing
