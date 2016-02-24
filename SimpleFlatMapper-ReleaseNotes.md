@@ -6,6 +6,10 @@
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
 
+## v2.8.4
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.4)
+- mysql batch upsert/insert downsizing fix
+
 ## v2.8.3
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.3)
 - fix some error reporting for csv
