@@ -5,6 +5,12 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.9
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9)
+- CsvParser 
+-- parse directly from string
+-- trim spaces option
+-- DefaultValueProperty support
 
 ## v2.8.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.4)
