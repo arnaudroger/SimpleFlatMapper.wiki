@@ -7,16 +7,16 @@
 
 ## v2.9.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.1)
-* CsvParser 
-**  default value with no mapping does no need Date Format
-**  can specify a supplier in defaultvalueproperty
+ CsvParser 
+*  default value with no mapping does no need Date Format
+*  can specify a supplier in defaultvalueproperty
 
 ## v2.9
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9)
-* CsvParser 
-** parse directly from string
-** trim spaces option
-** DefaultValueProperty support
+ CsvParser 
+* parse directly from string
+* trim spaces option
+* DefaultValueProperty support
 
 ## v2.8.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.8.4)
