@@ -5,6 +5,10 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.9.2
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.2)
+
+
 ## v2.9.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.1)
 
