@@ -5,6 +5,11 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+
+## v2.9.3
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.3)
+* Jooq Enum null Handling
+
 ## v2.9.2
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.2)
 
