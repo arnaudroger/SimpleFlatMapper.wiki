@@ -4,6 +4,12 @@
 * [CsvWriter](https://github.com/arnaudroger/SimpleFlatMapper/wiki/CsvWriter)
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
+
+## v2.9.5
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.5)
+* Default value supported on all mapper.
+* Csv parsing perf improvement.
+
 ## v2.9.4
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.4)
 * Param Name deductor printStackTrace
