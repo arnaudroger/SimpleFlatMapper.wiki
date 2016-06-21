@@ -6,7 +6,7 @@
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
 ## v2.9.6
-[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.5)
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.6)
 * Csv parsing perf improvement accross all strategy quotes/no quotes.
 
 ## v2.9.5
