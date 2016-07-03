@@ -6,6 +6,16 @@
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
 ## v2.9.6
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.8)
+* Jdbc Crud 
+ * better error message when primary key not defined
+ * support manual key definition
+
+## v2.9.7
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.7)
+* support java date time for jooq integration
+
+## v2.9.6
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.6)
 * Csv parsing perf improvement accross all strategy quotes/no quotes.
 
