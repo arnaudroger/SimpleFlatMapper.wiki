@@ -5,7 +5,14 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
-## v2.9.6
+## v2.10
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.10)
+* Csv
+ * add ParallelReader
+ * Perf improvement on csv with quotes, slight decrease with no quotes
+ * CellConsumer is a Functionnal Interface
+
+## v2.9.8
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.9.8)
 * Jdbc Crud 
  * better error message when primary key not defined
