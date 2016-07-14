@@ -5,6 +5,12 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.10.1
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.10.1)
+* csv parser better buffer resize condition
+* setup jdk 9 travis build
+* fix .. when generating class name for asm mapper on Array
+
 ## v2.10
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.10)
 * Csv
