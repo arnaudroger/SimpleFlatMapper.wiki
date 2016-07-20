@@ -5,6 +5,11 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.11
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.11)
+* support datastax 3.1
+* fix perf regression in csv mapper
+
 ## v2.10.1
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.10.1)
 * csv parser better buffer resize condition
