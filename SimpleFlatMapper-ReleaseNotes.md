@@ -5,6 +5,10 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.12
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.12)
+* csv date parser supports multi format per column
+
 ## v2.11
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.11)
 * support datastax 3.1
