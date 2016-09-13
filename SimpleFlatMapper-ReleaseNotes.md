@@ -5,6 +5,10 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.13
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.13)
+* Jdbc support native uuid on postgres
+
 ## v2.12
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.12)
 * csv date parser supports multi format per column
