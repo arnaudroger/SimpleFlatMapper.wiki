@@ -5,6 +5,10 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v2.14
+[Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.14)
+* Fix issue with UUID key in Crud
+
 ## v2.13
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.13)
 * Jdbc support native uuid on postgres
