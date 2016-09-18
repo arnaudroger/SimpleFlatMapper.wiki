@@ -5,6 +5,14 @@
 
 [More...](https://github.com/arnaudroger/SimpleFlatMapper#simple-flat-mapper-sfm-release-notes)
 
+## v3.0.b1
+* Big restruture to prepare for java9
+* Csv and jdbc split in sfm-csv and sfm-jdbc module
+* converter use ServiceLoader for extension
+* package rename org.sfm to org.simpleflatmapper, org.sfm.utils to org.simpleflatmapper.util
+* rename RowHandler to CheckedConsumer
+* ...
+
 ## v2.14
 [Issues](https://github.com/arnaudroger/SimpleFlatMapper/issues?q=milestone%3A2.14)
 * Fix issue with UUID key in Crud
