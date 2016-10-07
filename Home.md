@@ -4,7 +4,7 @@
 # Database
 - [JdbcMapper](http://simpleflatmapper.org/0102-getting-started-jdbc.html)
 - [Jooq Integration](http://simpleflatmapper.org/0106-getting-started-jooq.html)
-- [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/sfm-springjdbc)
+- [Spring Integration](http://simpleflatmapper.org/0104-getting-started-springjdbc.html)
 
 # Csv
 - [Csv Parser](CsvParser)
