@@ -3,7 +3,7 @@
 
 # Database
 - [JdbcMapper](http://simpleflatmapper.org/0102-getting-started-jdbc.html)
-- [Jooq Integration](SFM-Integration-with-Jooq-faster-object-mapping)
+- [Jooq Integration](http://simpleflatmapper.org/0106-getting-started-jooq.html)
 - [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/sfm-springjdbc)
 
 # Csv
