@@ -2,7 +2,7 @@
 - [Property Mapping](http://simpleflatmapper.org/0201-property-mapping.html)
 
 # Database
-- [JdbcMapper](JdbcMapper)
+- [JdbcMapper](http://simpleflatmapper.org/0102-getting-started-jdbc.html)
 - [Jooq Integration](SFM-Integration-with-Jooq-faster-object-mapping)
 - [Spring Integration](/arnaudroger/SimpleFlatMapper/tree/master/sfm-springjdbc)
 
