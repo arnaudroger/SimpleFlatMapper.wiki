@@ -1,3 +1,6 @@
+# TL DR
+use a library
+
 # How not to do it
 It's easy to think you can just write a quick loop line by line and split the line on the ,
 
