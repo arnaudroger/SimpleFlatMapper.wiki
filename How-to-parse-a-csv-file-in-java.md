@@ -1,5 +1,5 @@
 # TL DR
-use a library
+use a library, like mine [SimpleFlatMapper](http://simpleflatmapper.org/0101-getting-started-csv.html#reading-a-csv-file)
 
 # How not to do it
 It's easy to think you can just write a quick loop line by line and split the line on the ,
@@ -34,7 +34,7 @@ Jackson is the best json parser that I know of and dataformat-csv is an extensio
 Is my project and is aimed at mapping flat record to object. As part of that I also wrote a simple csv parser that is essentially a state machine iterating over the chars. It works pretty well and will give the best performance overall.
 
 ### [Univocity](https://github.com/uniVocity/univocity-parsers) 
-It's a very complete csv library that perform very well on very big files, unfortunatly not so good on more regular row numbers. I will skip the sample for that one for now as it prob won't be relevant for most uses.
+It's a very complete csv library that perform very well on very big files, unfortunately not so good on more regular row numbers. I will skip the sample for that one for now as it prob won't be relevant for most uses.
 
 PS still waiting for an update of the benchmark with 1.0.0 of sfm that fixes a lot of perf issue. I also need to update my fork with those result.
 
