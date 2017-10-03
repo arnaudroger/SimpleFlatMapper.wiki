@@ -1,5 +1,7 @@
 # TL DR
-use a library, like my [Java Csv Parser](http://simpleflatmapper.org/0101-getting-started-csv.html#reading-a-csv-file)# How not to do it
+use a library, like my [Java Csv Parser](http://simpleflatmapper.org/0101-getting-started-csv.html#reading-a-csv-file)
+
+# How not to do it
 It's easy to think you can just write a quick loop line by line and split the line on the ,
 
 ## BufferedReader + split
