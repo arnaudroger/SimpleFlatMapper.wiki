@@ -1,3 +1,5 @@
+Current version as of 25/11/2017 is 3.4.12 see [http://simpleflatmapper.org/](http://simpleflatmapper.org/)
+
 [SimpleFlatMapper](https://github.com/arnaudroger/SimpleFlatMapper) provides fast and easy to use mapper for
 
 - [Micro ORM](https://github.com/arnaudroger/SimpleFlatMapper/wiki/JdbcMapper) now with 1-n support!
