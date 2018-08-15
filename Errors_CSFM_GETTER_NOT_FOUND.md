@@ -2,6 +2,20 @@
 
 When mapping from a source - ie. ResultSet - to an object sfm could not find a getter that would return the type of the property.
 
+# Are you trying to map to an element of List?
+
+```
+class Foo {
+   List<String> bars;
+}
+```
+
+failed on column "bars" with an error message like 
+
+```
+
+```
+
 # Then what?
 
 You will need to provide a custom getter to the framework that will build the specific type from the source object. you can also provide a getter factory that will build a getter based on the field key.
@@ -37,3 +51,5 @@ You will need to provide a custom getter to the framework that will build the sp
 
 ```
 [More details](https://github.com/arnaudroger/SimpleFlatMapper/blob/master/sfm/src/test/java/org/sfm/samples/CsfmGetterNotFoundTest.java)
+
+PS : what is CSFM - Constant Source Field Mapper, ie ResultSet to T
