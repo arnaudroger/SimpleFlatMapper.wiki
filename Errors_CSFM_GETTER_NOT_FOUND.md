@@ -13,8 +13,16 @@ class Foo {
 failed on column "bars" with an error message like 
 
 ```
+Could not find getter for ColumnKey [columnName=bars, columnIndex=1, sqlType=-99999] type ParameterizedTypeImpl{rawType=interface java.util.List, types=[class java.lang.String]} path bars
+```
+
+you will need to rename the column either in the query or by adding an alias to force sfm to map the column to the underlying element.
+the column name needs to be `bars_val`, it does not have to be `val` can be anything of your liking.
 
 ```
+select bars as bars_val
+```
+
 
 # Then what?
 
