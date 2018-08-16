@@ -22,7 +22,11 @@ the column name needs to be `bars_val`, it does not have to be `val` can be anyt
 ```
 select bars as bars_val
 ```
+or 
 
+```
+JdbcMapperFactory.newInstance().addAlias("bars", "bars_val")....
+```
 
 # Then what?
 
