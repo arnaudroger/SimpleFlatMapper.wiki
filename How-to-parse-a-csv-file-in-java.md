@@ -97,7 +97,7 @@ try (Reader reader = new FileReader(myfile)) {
 CsvMapper csvMapper = new CsvMapper();
 CsvSchema schema = CsvSchema.emptySchema().withHeader(); 
 
-ObjectReader oReader = csvMapper.reader(MyObject.class).with(schema)
+ObjectReader oReader = csvMapper.reader(MyObject.class).with(schema);
 
 try (Reader reader = new FileReader(myfile)) {
     MappingIterator<MyObject> mi = oReader.readValues(reader);
