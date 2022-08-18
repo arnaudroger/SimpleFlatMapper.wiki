@@ -27,7 +27,7 @@ But from 1.6.0 if you define the column "id" as a key.
 ```java 
 JdbcMapper<Professor> mapper 
    = JdbcMapperFactory
-        .newIntance()
+        .newInstance()
         .addKeys("id", "students_id")
         .newMapper(Professor.class);
 ```
